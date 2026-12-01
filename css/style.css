@@ -1803,13 +1803,13 @@ h1, h2, h3, h4, h5, h6 {
   display: inline-block;
   background: #FFFFFF;
   border-radius: 16px;
-  padding: 10px 18px;
+  padding: 8px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
   margin-bottom: 20px;
 }
 
 .dfb-hero-logo-card img {
-  height: 68px;
+  height: 150px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -2128,3 +2128,49 @@ h1, h2, h3, h4, h5, h6 {
    ============================================================ */
 html:not([lang="en"]) [data-lang-block="en"] { display: none !important; }
 html[lang="en"] [data-lang-block="fr"] { display: none !important; }
+
+/* ===== Brand emphasis (logo + company name) ===== */
+.header-logo-link { gap: 12px; text-decoration: none; }
+.header-brand { display: flex; flex-direction: column; line-height: 1.05; font-family: var(--font-heading); }
+.header-brand-name { font-size: 1.02rem; font-weight: 900; letter-spacing: 1px; color: #FFFFFF; }
+.header-brand-sub { font-size: 0.72rem; font-weight: 800; letter-spacing: 1.6px; color: var(--color-gold-light); margin-top: 3px; }
+@media (min-width: 1080px) and (max-width: 1379px) { .header-brand { display: none; } }
+@media (max-width: 360px) { .header-brand-name { font-size: 0.9rem; } .header-brand-sub { font-size: 0.64rem; } }
+
+.hero-brand { display: flex; align-items: center; gap: 22px; margin-bottom: 30px; }
+.hero-brand-logo { width: 118px; height: auto; flex: none; padding: 10px; border-radius: 22px;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(242,210,122,0.45);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.hero-brand-text { display: flex; flex-direction: column; font-family: var(--font-heading); line-height: 1; }
+.hero-brand-kicker { font-size: 0.74rem; font-weight: 800; letter-spacing: 2.4px; text-transform: uppercase; color: #E2E8F0; margin-bottom: 8px; }
+.hero-brand-name { font-size: 2rem; font-weight: 900; letter-spacing: 1px; color: #FFFFFF; text-shadow: 0 4px 18px rgba(0,0,0,0.45); }
+.hero-brand-name span { color: var(--color-gold-light); }
+.hero-brand-name-2 { color: var(--color-gold-light); margin-top: 4px; }
+.hero-brand-name small { font-size: 0.5em; letter-spacing: 2px; color: #FFFFFF; vertical-align: middle; }
+.hero-brand-loc { margin-top: 12px; font-size: 0.74rem; font-weight: 800; letter-spacing: 1.8px; color: var(--color-gold-light); opacity: 0.9; }
+@media (min-width: 768px) {
+  .hero-brand { gap: 30px; margin-bottom: 36px; }
+  .hero-brand-logo { width: 170px; padding: 14px; border-radius: 28px; }
+  .hero-brand-name { font-size: 3.4rem; }
+  .hero-brand-kicker { font-size: 0.85rem; }
+  .hero-brand-loc { font-size: 0.85rem; }
+}
+@media (max-width: 400px) {
+  .hero-brand { gap: 14px; }
+  .hero-brand-logo { width: 92px; }
+  .hero-brand-name { font-size: 1.55rem; }
+}
+.header-brand-name, .header-brand-sub, .hero-brand-kicker, .hero-brand-loc { white-space: nowrap; }
+@media (max-width: 1079px) {
+  .header-logo-link { gap: 8px; }
+  .header-logo-img { height: 60px; }
+  .header-brand-name { font-size: 0.86rem; letter-spacing: 0.6px; }
+  .header-brand-sub { font-size: 0.6rem; letter-spacing: 1.1px; }
+}
+@media (max-width: 400px) {
+  .hero-brand-kicker { font-size: 0.58rem; letter-spacing: 1.4px; }
+  .hero-brand-loc { font-size: 0.58rem; letter-spacing: 1.1px; }
+}
+@media (max-width: 359px) { .header-brand { display: none; } }
+
+@media (min-width: 768px) { .dfb-hero-logo-card img { height: 190px; } }
