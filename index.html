@@ -106,6 +106,10 @@
               <span class="dropdown-dot"></span>
               <span data-i18n="nav.realEstateMenu.buy">Acheter & Sécuriser</span>
             </a>
+            <a href="biens-disponibles/index.html" class="dropdown-link">
+              <span class="dropdown-dot" style="background-color: #22C55E;"></span>
+              <strong style="color:#FFFFFF;" data-en="Available properties">Biens disponibles</strong>
+            </a>
             <a href="immobilier/gestion-locative/index.html" class="dropdown-link">
               <span class="dropdown-dot" style="background-color: var(--color-gold);"></span>
               <strong style="color: var(--color-gold-light);" data-i18n="nav.realEstateMenu.rentalManagement">Gestion Locative & Loyer Garanti</strong>
@@ -176,6 +180,7 @@
         <a href="immobilier/index.html" class="mobile-nav-link" data-i18n="nav.immobilier">Immobilier ▾</a>
         <ul class="mobile-sub-menu">
           <li><a href="immobilier/index.html" class="mobile-sub-link" data-i18n="nav.realEstateMenu.overview">Aperçu de l'offre</a></li>
+          <li><a href="biens-disponibles/index.html" class="mobile-sub-link" data-en="Available properties">Biens disponibles</a></li>
           <li><a href="immobilier/gestion-locative/index.html" class="mobile-sub-link" style="color: var(--color-gold-light);" data-i18n="nav.realEstateMenu.rentalManagement">Gestion Locative & Loyer Garanti</a></li>
           <li><a href="diaspora/index.html" class="mobile-sub-link" data-i18n="nav.realEstateMenu.diaspora">Offre Diaspora</a></li>
         </ul>
@@ -371,6 +376,21 @@
               </div>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIENS DISPONIBLES (3 derniers) -->
+    <section class="section-pad bg-pearl" aria-labelledby="biens-home-heading" data-hide-if-empty>
+      <div class="container">
+        <div class="section-head fade-in-up">
+          <div class="badge-tag" data-en="LISTINGS">ANNONCES</div>
+          <h2 class="section-title" id="biens-home-heading" data-en="Our available properties">Nos biens disponibles</h2>
+          <p class="section-subtitle" data-en="Apartments, houses and offices selected by our team. Book your viewing on WhatsApp.">Appartements, maisons et bureaux sélectionnés par notre équipe. Programmez votre visite sur WhatsApp.</p>
+        </div>
+        <div id="biens-grid" class="biens-grid" data-max="3"></div>
+        <div style="text-align:center;margin-top:32px;">
+          <a href="biens-disponibles/index.html" class="btn btn-gold" data-en="See all available properties">Voir tous les biens disponibles</a>
         </div>
       </div>
     </section>
@@ -849,6 +869,9 @@
 
   <!-- Configuration and Core JS Scripts -->
   <script src="config.js"></script>
+  <script>window.MBC_BASE = "";</script>
+  <script src="annonces.js?v=1"></script>
+  <script src="js/biens.js?v=2"></script>
   <script src="js/main.js?v=20261201"></script>
 </body>
 </html>
