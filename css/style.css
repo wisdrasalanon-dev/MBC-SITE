@@ -2340,3 +2340,12 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
   .site-header.scrolled .header-logo-img { height: 66px; transform: translateY(0); }
 }
 .btn-submit-wa { white-space: normal; text-align: center; max-width: 100%; }
+/* v3 : logo entièrement contenu dans l'en-tête, centré */
+:root { --header-height: 100px; }
+.header-logo-img { height: 88px; transform: none; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25); }
+.site-header.scrolled .header-logo-img { height: 76px; transform: none; }
+@media (max-width: 1079px) {
+  :root { --header-height: 84px; }
+  .header-logo-img { height: 72px; transform: none; }
+  .site-header.scrolled .header-logo-img { height: 64px; transform: none; }
+}
