@@ -22,25 +22,16 @@ const SITE_CONFIG = {
   },
   contacts: {
     primaryPhone: {
-      display: "+229 97 58 20 37",
-      raw: "22997582037",
-      waUrl: "https://wa.me/22997582037",
+      display: "+229 01 97 58 20 37",
+      raw: "2290197582037",
+      waUrl: "https://wa.me/2290197582037",
       label: "Standard / WhatsApp Principal",
       isPrimary: true
     },
     secondaryPhones: [
-      {
-        display: "+229 01 97 58 20 37",
-        raw: "2290197582037",
-        waUrl: "https://wa.me/2290197582037",
-        label: "Ligne 2"
-      },
-      {
-        display: "+229 01 57 63 63 72",
-        raw: "2290157636372",
-        waUrl: "https://wa.me/2290157636372",
-        label: "Ligne 3"
-      }
+      { display: "+229 01 53 77 91 91", raw: "2290153779191", waUrl: "https://wa.me/2290153779191", label: "Ligne 2" },
+      { display: "+229 01 57 63 63 72", raw: "2290157636372", waUrl: "https://wa.me/2290157636372", label: "Ligne 3" },
+      { display: "+1 (859) 529-6838", raw: "18595296838", waUrl: "https://wa.me/18595296838", label: "Ligne USA" }
     ],
     email: "mahalakshmibusinesscenter@gmail.com",
     facebook: {
@@ -48,7 +39,7 @@ const SITE_CONFIG = {
       url: null // [Lien exact à fournir : masqué tant que non fourni]
     },
     address: {
-      street: null, // [À fournir : masqué]
+      street: "Quartier Agla",
       city: "Cotonou",
       country: "Bénin",
       landmark: null, // [Repère à fournir : masqué]
@@ -77,7 +68,7 @@ const SITE_CONFIG = {
       taglineEN: "Buy, sell, rent, manage",
       slug: "/immobilier",
       accentColor: "#0B3FA8",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "Votre patrimoine immobilier, de A à Z.",
       signatureEN: "Your real estate assets, from A to Z.",
       image: "/public/images/dept-immobilier.webp",
@@ -93,7 +84,7 @@ const SITE_CONFIG = {
       taglineEN: "Design, build, renovate, supervise",
       slug: "/btp-construction",
       accentColor: "#E07A1F",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "MBC BTP — Construisons vos projets avec méthode et confiance.",
       signatureEN: "MBC BTP — Building your projects with precision and confidence.",
       image: "/public/images/dept-btp.webp",
@@ -109,7 +100,7 @@ const SITE_CONFIG = {
       taglineEN: "Homes, offices, buildings, post-construction",
       slug: "/nettoyage-entretien",
       accentColor: "#1AA6A6",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "MBC Nettoyage — Nous prenons soin de vos espaces.",
       signatureEN: "MBC Cleaning — Taking meticulous care of your spaces.",
       image: "/public/images/dept-nettoyage.webp",
@@ -125,7 +116,7 @@ const SITE_CONFIG = {
       taglineEN: "Ticketing, hotels, vacations, assistance",
       slug: "/voyages-tourisme",
       accentColor: "#2D9CDB",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "MBC Voyages & Tourisme — Votre voyage commence avec nous.",
       signatureEN: "MBC Travel & Tourism — Your journey begins with us.",
       image: "/public/images/dept-voyages.webp",
@@ -141,7 +132,7 @@ const SITE_CONFIG = {
       taglineEN: "Short or long term, with or without chauffeur",
       slug: "/location-vehicules",
       accentColor: "#3A3F4B",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "MBC Location de véhicules — Votre mobilité, notre priorité.",
       signatureEN: "MBC Vehicle Rental — Your mobility, our priority.",
       image: "/public/images/dept-vehicules.webp",
@@ -157,7 +148,7 @@ const SITE_CONFIG = {
       taglineEN: "Websites, branding, advertising, social media",
       slug: "/communication-digital",
       accentColor: "#6B3FD4",
-      whatsappPhone: "22997582037",
+      whatsappPhone: "2290197582037",
       signatureFR: "MBC Communication & Digital — Votre image mérite le meilleur.",
       signatureEN: "MBC Communication & Digital — Your brand deserves the best.",
       image: "/public/images/dept-communication.webp",

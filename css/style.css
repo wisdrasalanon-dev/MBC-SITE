@@ -2208,3 +2208,4 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
 .rent-formula-gold strong { color: var(--color-gold-light); }
 .fixed-rent-amount-box .counter-value { white-space: nowrap; }
 @media (max-width: 480px) { .fixed-rent-amount-box .counter-value { font-size: 2rem; } }
+.footer-phones a, .contact-phone-list a { display: block; line-height: 1.75; text-decoration: none; }
