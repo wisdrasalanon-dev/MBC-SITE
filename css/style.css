@@ -2315,3 +2315,28 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
   .bien-media { grid-area: media; } .bien-details { grid-area: details; } .bien-side { grid-area: side; }
 }
 .bien-badge.vente { background: #B45309; }
+
+/* ===== Logo en-tête : carte blanche, bien lisible ===== */
+.header-logo-link { position: relative; z-index: 2; height: var(--header-height); align-items: center; }
+.header-logo-img {
+  height: 112px; width: auto; background: #FFFFFF; padding: 6px 9px; border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35); filter: none;
+  transform: translateY(22px); transition: height .3s ease, transform .3s ease, padding .3s ease;
+}
+.site-header.scrolled .header-logo-img { height: 70px; padding: 4px 6px; border-radius: 12px; transform: translateY(0); }
+@media (max-width: 1079px) {
+  .header-logo-img { height: 84px; padding: 4px 6px; border-radius: 12px; transform: translateY(12px); }
+  .site-header.scrolled .header-logo-img { height: 62px; transform: translateY(0); }
+}
+/* v2 : en-tête plus haut, logo moins débordant */
+:root { --header-height: 96px; }
+.header-logo-img { height: 104px; transform: translateY(10px); }
+.site-header.scrolled .header-logo-img { height: 80px; transform: translateY(0); }
+.header-brand { display: none; }
+@media (min-width: 1500px) { .header-brand { display: flex; } }
+@media (max-width: 1079px) {
+  :root { --header-height: 82px; }
+  .header-logo-img { height: 78px; transform: translateY(6px); }
+  .site-header.scrolled .header-logo-img { height: 66px; transform: translateY(0); }
+}
+.btn-submit-wa { white-space: normal; text-align: center; max-width: 100%; }
