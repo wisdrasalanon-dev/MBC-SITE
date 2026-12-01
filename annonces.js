@@ -6,6 +6,64 @@
  */
 window.MBC_ANNONCES = [
   {
+    id: "akpakpa-maison-01",
+    visible: true,
+    datePublication: "2026-12-01",
+    transaction: "vente",
+    type: { fr: "Maison", en: "House" },
+    titre: {
+      fr: "Maison à vendre au bord de la nouvelle corniche",
+      en: "House for sale on the new waterfront road"
+    },
+    usage: { fr: "Commerce, restaurant, guesthouse ou habitation", en: "Retail, restaurant, guesthouse or residential" },
+    localisation: {
+      fr: "Cotonou, Akpakpa – au bord du goudron et de la nouvelle corniche, près du pont de Tokpa",
+      en: "Cotonou, Akpakpa – on the main road and the new waterfront, near Tokpa bridge"
+    },
+    ville: "Cotonou",
+    prix: 40000000,
+    periode: { fr: "", en: "" },
+    chiffres: { chambres: 2, niveau: { fr: "Garage + dépendances", en: "Garage + outbuildings" } },
+    accroche: {
+      fr: "Opportunité rare à Akpakpa : maison très bien située au bord du goudron et de la nouvelle corniche, près du pont de Tokpa. Un emplacement idéal pour un commerce, un restaurant, une guesthouse ou une simple habitation.",
+      en: "A rare opportunity in Akpakpa: a very well-located house on the main road and the new waterfront, near Tokpa bridge. An ideal spot for a shop, a restaurant, a guesthouse or a family home."
+    },
+    pointsForts: {
+      fr: [
+        "Au bord du goudron et de la nouvelle corniche",
+        "Près du pont de Tokpa",
+        "Appartement principal : 2 chambres salon, tout carrelé",
+        "Arrière-cour",
+        "Dépendances (chambres) extérieures pour le personnel ou les visiteurs",
+        "Grand garage",
+        "Idéal commerce, restaurant, guesthouse ou habitation"
+      ],
+      en: [
+        "On the main road and the new waterfront",
+        "Near Tokpa bridge",
+        "Main apartment: 2 bedrooms and living room, fully tiled",
+        "Backyard",
+        "Outbuildings (rooms) for staff or guests",
+        "Large garage",
+        "Ideal for retail, restaurant, guesthouse or residential use"
+      ]
+    },
+    conditions: [
+      { fr: ["Prix de vente", "40 000 000 FCFA"], en: ["Sale price", "40,000,000 FCFA"] },
+      { fr: ["Permis d'habiter", "Disponible"], en: ["Occupancy permit", "Available"] },
+      { fr: ["Convention notariée", "Disponible"], en: ["Notarised agreement", "Available"] },
+      { fr: ["Attestation de recasement", "En cours"], en: ["Resettlement certificate", "In progress"] },
+      { fr: ["Commission d'agence", "Nous consulter"], en: ["Agency commission", "Please ask us"] }
+    ],
+    photos: [
+      { src: "images/biens/akpakpa-maison-01/01.webp", fr: "Devant la maison : la nouvelle corniche", en: "In front of the house: the new waterfront road" },
+      { src: "images/biens/akpakpa-maison-01/02.webp", fr: "Grand salon", en: "Large living room" },
+      { src: "images/biens/akpakpa-maison-01/03.webp", fr: "Salon", en: "Living room" },
+      { src: "images/biens/akpakpa-maison-01/04.webp", fr: "Cour et dépendances", en: "Courtyard and outbuildings" },
+      { src: "images/biens/akpakpa-maison-01/05.webp", fr: "Entrée / sortie portail et garage", en: "Gate entrance and garage" }
+    ]
+  },
+  {
     id: "godomey-3ch-01",
     visible: true,
     datePublication: "2026-12-01",

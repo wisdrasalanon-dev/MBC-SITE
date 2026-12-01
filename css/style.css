@@ -2314,3 +2314,4 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
   .bien-fiche-grid { grid-template-areas: "media side" "details side"; grid-template-rows: auto 1fr; row-gap: 0; }
   .bien-media { grid-area: media; } .bien-details { grid-area: details; } .bien-side { grid-area: side; }
 }
+.bien-badge.vente { background: #B45309; }

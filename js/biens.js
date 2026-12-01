@@ -39,8 +39,8 @@
   function waUrl(a) {
     var url = location.origin + '/biens-disponibles/fiche/?id=' + encodeURIComponent(a.id);
     var msg = lang() === 'en'
-      ? 'Hello MBC, I would like to book a viewing for: ' + t(a.titre) + ' – ' + t(a.localisation) + ' (' + price(a.prix) + ' FCFA ' + t(a.periode) + ').\n' + url
-      : 'Bonjour MBC, je souhaite programmer une visite pour : ' + t(a.titre) + ' – ' + t(a.localisation) + ' (' + price(a.prix) + ' FCFA ' + t(a.periode) + ').\n' + url;
+      ? 'Hello MBC, I would like to book a viewing for: ' + t(a.titre) + ' – ' + t(a.localisation) + ' (' + price(a.prix) + ' FCFA' + (t(a.periode) ? ' ' + t(a.periode) : '') + ').\n' + url
+      : 'Bonjour MBC, je souhaite programmer une visite pour : ' + t(a.titre) + ' – ' + t(a.localisation) + ' (' + price(a.prix) + ' FCFA' + (t(a.periode) ? ' ' + t(a.periode) : '') + ').\n' + url;
     return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
   }
 
@@ -49,7 +49,7 @@
     return '<article class="bien-card">' +
       '<a href="' + ficheUrl(a) + '" class="bien-card-media">' +
         '<img src="' + BASE + esc(a.photos[0].src) + '" alt="' + esc(t(a.titre)) + '" loading="lazy">' +
-        '<span class="bien-badge">' + esc(t(L[a.transaction] || L.location)) + '</span>' +
+        '<span class="bien-badge ' + (a.transaction === 'vente' ? 'vente' : '') + '">' + esc(t(L[a.transaction] || L.location)) + '</span>' +
         '<span class="bien-photos-count">' + ICON.cam + a.photos.length + ' ' + t(L.photos) + '</span>' +
       '</a>' +
       '<div class="bien-card-body">' +
@@ -115,7 +115,7 @@
             '<div class="bien-thumbs">' + thumbs + '</div>' +
           '</div>' +
           '<aside class="bien-side">' +
-            '<span class="bien-badge static">' + esc(t(L[a.transaction] || L.location)) + '</span>' +
+            '<span class="bien-badge static ' + (a.transaction === 'vente' ? 'vente' : '') + '">' + esc(t(L[a.transaction] || L.location)) + '</span>' +
             '<h1 class="bien-title">' + esc(t(a.titre)) + '</h1>' +
             '<p class="bien-card-loc">' + ICON.pin + esc(t(a.localisation)) + '</p>' +
             '<div class="bien-side-price">' + price(a.prix) + ' <small>FCFA ' + esc(t(a.periode)) + '</small></div>' +
