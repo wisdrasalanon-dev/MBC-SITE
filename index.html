@@ -32,7 +32,7 @@
   <link rel="apple-touch-icon" href="public/images/logo-mbc-compact.png">
 
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=20261201i">
+  <link rel="stylesheet" href="css/style.css?v=20261201j">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -211,7 +211,32 @@
     <!-- 1. HERO SECTION -->
     <section class="hero-section" aria-label="Introduction MBC Immobilier & Services">
       <div class="hero-bg-media">
-        <img src="public/images/hero-villa-benin.webp" alt="Villa moderne contemporaine à Cotonou au Bénin" class="hero-bg-img" fetchpriority="high">
+        <div class="hero-motion">
+          <img src="public/images/hero-villa-benin.webp" alt="Villa moderne contemporaine à Cotonou au Bénin" class="hero-bg-img" fetchpriority="high">
+          <svg class="hero-water" viewBox="0 0 1376 768" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <clipPath id="poolClip"><polygon points="489,567 871,499 1253,507 1244,522 848,673"/></clipPath>
+              <filter id="poolWater" filterUnits="userSpaceOnUse" x="470" y="488" width="800" height="200" color-interpolation-filters="sRGB">
+                <feTurbulence type="fractalNoise" baseFrequency="0.010 0.055" numOctaves="2" seed="7" result="noise">
+                  <animate attributeName="baseFrequency" dur="7s" values="0.010 0.055;0.013 0.070;0.010 0.055" repeatCount="indefinite"/>
+                  <animate attributeName="seed" dur="14s" values="7;8;9;10;7" calcMode="discrete" repeatCount="indefinite"/>
+                </feTurbulence>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+              <linearGradient id="poolShine" x1="0" y1="0" x2="1" y2="0.25">
+                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                <stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#poolClip)">
+              <image href="public/images/hero-villa-benin.webp" x="0" y="0" width="1376" height="768" filter="url(#poolWater)"/>
+              <rect class="pool-shine" x="300" y="480" width="260" height="220" fill="url(#poolShine)">
+                <animate attributeName="x" dur="6s" values="300;1250" repeatCount="indefinite"/>
+              </rect>
+            </g>
+          </svg>
+        </div>
         <div class="hero-overlay"></div>
       </div>
       <div class="container hero-content">

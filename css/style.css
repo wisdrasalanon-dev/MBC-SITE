@@ -2362,3 +2362,11 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
 @media (min-width: 768px) { .hero-brand-logo { width: 170px; padding: 12px; border-radius: 22px; } }
 @media (max-width: 400px) { .hero-brand-logo { width: 92px; padding: 6px; } }
 @media (max-width: 480px) { .hero-section .badge-tag { font-size: 0.64rem; letter-spacing: 0.8px; padding: 6px 12px; white-space: nowrap; } }
+
+/* ===== Accueil : arrière-plan animé (zoom lent + eau de la piscine) ===== */
+.hero-motion { position: absolute; inset: 0; transform-origin: center center; will-change: transform;
+  animation: heroKenBurns 16s ease-in-out infinite alternate; }
+.hero-motion .hero-bg-img { animation: none; display: block; }
+.hero-water { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.pool-shine { mix-blend-mode: soft-light; }
+@media (prefers-reduced-motion: reduce) { .hero-motion { animation: none; } .hero-water { display: none; } }
