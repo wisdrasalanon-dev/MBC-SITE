@@ -2188,3 +2188,23 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
   box-shadow: 0 24px 60px rgba(0,0,0,0.45); transition: transform .3s ease; }
 .dfb-home-visual:hover { transform: translateY(-4px) scale(1.01); }
 .dfb-home-visual img { display: block; width: 100%; height: auto; }
+
+/* ===== Home: parcours image + 2 formules ===== */
+.journey-visual { position: relative; margin: 0 0 40px; border-radius: 22px; overflow: hidden; box-shadow: 0 18px 45px rgba(10,31,77,0.18); }
+.journey-visual img { display: block; width: 100%; height: 240px; object-fit: cover; }
+@media (min-width: 768px) { .journey-visual img { height: 360px; } }
+.journey-visual figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 24px 18px;
+  background: linear-gradient(to top, rgba(10,31,77,0.85), transparent); color: #FFFFFF;
+  font-family: var(--font-heading); font-weight: 800; font-size: 1.2rem; letter-spacing: 0.3px; }
+@media (min-width: 768px) { .journey-visual figcaption { font-size: 1.6rem; padding: 60px 36px 26px; } }
+.rent-formulas { display: grid; gap: 12px; margin: 6px 0 22px; }
+.rent-formula { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.18); }
+.rent-formula strong { color: #FFFFFF; font-family: var(--font-heading); font-size: 1.12rem; }
+.rent-formula-num { flex: none; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-heading); font-weight: 900; background: rgba(255,255,255,0.15); color: #FFFFFF; }
+.rent-formula-gold { border-color: rgba(242,210,122,0.7); background: rgba(212,167,44,0.14); }
+.rent-formula-gold .rent-formula-num { background: var(--color-gold-light); color: #0A1F4D; }
+.rent-formula-gold strong { color: var(--color-gold-light); }
+.fixed-rent-amount-box .counter-value { white-space: nowrap; }
+@media (max-width: 480px) { .fixed-rent-amount-box .counter-value { font-size: 2rem; } }
