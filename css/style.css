@@ -2174,3 +2174,17 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
 @media (max-width: 359px) { .header-brand { display: none; } }
 
 @media (min-width: 768px) { .dfb-hero-logo-card img { height: 190px; } }
+
+/* ===== Home: Programme DFB ===== */
+.dfb-home-grid { position: relative; z-index: 3; display: grid; grid-template-columns: 1fr; gap: 36px; align-items: center; }
+@media (min-width: 992px) { .dfb-home-grid { grid-template-columns: 1fr 1.05fr; gap: 56px; } }
+.dfb-home-title { font-size: 2.3rem; font-weight: 900; line-height: 1.08; color: #FFFFFF; margin: 14px 0 12px; letter-spacing: -0.5px; }
+.dfb-home-title span { display: block; color: #9BD15A; }
+@media (min-width: 768px) { .dfb-home-title { font-size: 3.3rem; } }
+.dfb-home-slogan { font-style: italic; color: #F2D27A; font-size: 1.15rem; font-weight: 600; margin-bottom: 6px; }
+.dfb-home-text .dfb-home-bullets { margin-bottom: 26px; }
+.dfb-home-text .dfb-home-bullets li { font-size: 1.05rem; font-weight: 700; }
+.dfb-home-visual { display: block; border-radius: 22px; overflow: hidden; border: 3px solid rgba(242,210,122,0.75);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.45); transition: transform .3s ease; }
+.dfb-home-visual:hover { transform: translateY(-4px) scale(1.01); }
+.dfb-home-visual img { display: block; width: 100%; height: auto; }
