@@ -15,8 +15,8 @@ const SITE_CONFIG = {
     tradeName: "MBC IMMOBILIER & SERVICES SARL — Mahalakshmi Business Center",
     signatureFR: "Votre partenaire de confiance !",
     signatureEN: "Your trusted partner!",
-    taglineFR: "Une vision globale, six départements, un seul partenaire.",
-    taglineEN: "A comprehensive vision, six departments, one single partner.",
+    taglineFR: "Une vision globale, quatre départements, un seul partenaire.",
+    taglineEN: "A comprehensive vision, four departments, one single partner.",
     internalMotto: "Vision • Stratégie • Contrôle • Développement",
     siteUrl: "https://mbc-immobilier-services.bj"
   },
@@ -121,38 +121,6 @@ const SITE_CONFIG = {
       signatureEN: "MBC Travel & Tourism — Your journey begins with us.",
       image: "/public/images/dept-voyages.webp",
       heroImage: "/public/images/dept-voyages.webp"
-    },
-    {
-      id: "vehicules",
-      number: "05",
-      code: "VEH",
-      nameFR: "Location de véhicules",
-      nameEN: "Vehicle Rental",
-      taglineFR: "Courte ou longue durée, avec ou sans chauffeur",
-      taglineEN: "Short or long term, with or without chauffeur",
-      slug: "/location-vehicules",
-      accentColor: "#3A3F4B",
-      whatsappPhone: "2290197582037",
-      signatureFR: "MBC Location de véhicules — Votre mobilité, notre priorité.",
-      signatureEN: "MBC Vehicle Rental — Your mobility, our priority.",
-      image: "/public/images/dept-vehicules.webp",
-      heroImage: "/public/images/dept-vehicules.webp"
-    },
-    {
-      id: "communication",
-      number: "06",
-      code: "COM",
-      nameFR: "Communication & Digital",
-      nameEN: "Communication & Digital",
-      taglineFR: "Sites web, logos, publicité, réseaux sociaux",
-      taglineEN: "Websites, branding, advertising, social media",
-      slug: "/communication-digital",
-      accentColor: "#6B3FD4",
-      whatsappPhone: "2290197582037",
-      signatureFR: "MBC Communication & Digital — Votre image mérite le meilleur.",
-      signatureEN: "MBC Communication & Digital — Your brand deserves the best.",
-      image: "/public/images/dept-communication.webp",
-      heroImage: "/public/images/dept-communication.webp"
     }
   ]
 };

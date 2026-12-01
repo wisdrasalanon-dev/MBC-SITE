@@ -65,22 +65,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mbc-immobilier-services.bj/location-vehicules/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mbc-immobilier-services.bj/location-vehicules/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mbc-immobilier-services.bj/location-vehicules/?lang=en"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mbc-immobilier-services.bj/communication-digital/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://mbc-immobilier-services.bj/communication-digital/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://mbc-immobilier-services.bj/communication-digital/?lang=en"/>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://mbc-immobilier-services.bj/a-propos/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>

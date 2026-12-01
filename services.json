@@ -355,57 +355,5 @@
       "VIP meet & greet airport greeting at Cotonou Cardinal Bernardin Gantin Airport",
       "Travel visa guidance and journey planning assistance"
     ]
-  },
-  "vehicules": {
-    "titleFR": "Location de véhicules",
-    "titleEN": "Vehicle Rental",
-    "signatureFR": "MBC Location de véhicules — Votre mobilité, notre priorité.",
-    "signatureEN": "MBC Vehicle Rental — Your mobility, our priority.",
-    "pitchFR": "La mobilité adaptée à vos besoins.",
-    "pitchEN": "Mobility tailored to your lifestyle and demands.",
-    "servicesFR": [
-      "Location courte durée pour séjours ponctuels, vacances ou déplacements professionnels",
-      "Location moyenne et longue durée (LLD) pour expatriés, entreprises et institutions",
-      "Véhicules avec chauffeurs professionnels expérimentés, courtois et connaissant parfaitement le réseau routier",
-      "Option de mise à disposition en conduite autonome (sans chauffeur)",
-      "Transferts aéroport Cotonou – hôtel – domicile en toute ponctualité",
-      "Véhicules récents, climatisés, révisés et assurés tous risques",
-      "Catégories diversifiées : citadines confortables, berlines exécutives, SUV tout-terrain et minibus"
-    ],
-    "servicesEN": [
-      "Short-term vehicle rentals for holidays, family visits, or business trips",
-      "Long-term leasing (LLD) solutions for corporate executives and international organizations",
-      "Vehicles paired with experienced, polite professional chauffeurs with deep route knowledge",
-      "Self-drive rental availability subject to documentation verification",
-      "Prompt airport pickup and drop-off transfers to hotels or residences",
-      "Modern, air-conditioned, strictly serviced vehicles with comprehensive insurance",
-      "Diverse fleet: fuel-efficient city compacts, executive sedans, 4x4 SUVs, and executive passenger vans"
-    ],
-    "conditionNoticeFR": "La réservation est confirmée après vérification de la disponibilité du véhicule sélectionné et validation des conditions de location.",
-    "conditionNoticeEN": "Reservations are confirmed following fleet availability verification and validation of rental documentation."
-  },
-  "communication": {
-    "titleFR": "Communication & Digital",
-    "titleEN": "Communication & Digital",
-    "signatureFR": "MBC Communication & Digital — Votre image mérite le meilleur.",
-    "signatureEN": "MBC Communication & Digital — Your brand deserves the best.",
-    "pitchFR": "Donnez de la visibilité à vos idées et à votre entreprise.",
-    "pitchEN": "Give high visibility to your vision and enterprise.",
-    "servicesFR": [
-      "Conception et développement de sites web professionnels (vitrines, institutionnels, catalogues)",
-      "Création d'identités visuelles complètes : logos distinctifs, chartes graphiques, typographies",
-      "Conception de supports imprimés et digitaux : flyers, dépliants, kakémonos, cartes de visite de luxe",
-      "Gestion professionnelle et animation stratégique des réseaux sociaux (LinkedIn, Facebook, Instagram)",
-      "Élaboration de stratégies de communication et campagnes publicitaires digitales ciblées",
-      "Rédaction de contenus professionnels et valorisation de marque"
-    ],
-    "servicesEN": [
-      "Design and custom development of responsive corporate websites and digital showcases",
-      "Corporate brand identity development: distinctive logos, style guides, and color systems",
-      "Graphic design for print and digital assets: brochures, roll-up banners, luxury business cards",
-      "Professional social media management and community curation (LinkedIn, Facebook, Instagram)",
-      "Digital marketing strategy, ad campaigns, and brand reputation enhancement",
-      "Professional copywriting and strategic brand positioning"
-    ]
   }
 }
