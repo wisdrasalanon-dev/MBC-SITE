@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cGoldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0BE" />
+      <stop offset="100%" stop-color="#F2D27A" />
+    </linearGradient>
+    <linearGradient id="cBlueDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="cRedDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F87171" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+  </defs>
+  <!-- Monogram -->
+  <g transform="translate(0, 2)">
+    <path d="M 6 30 L 28 8 L 50 30" fill="none" stroke="url(#cGoldDark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="3" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cBlueDark)">M</text>
+    <text x="26" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cRedDark)">B</text>
+    <text x="47" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cGoldDark)">C</text>
+  </g>
+  <line x1="78" y1="12" x2="78" y2="58" stroke="url(#cGoldDark)" stroke-width="1.8" opacity="0.7"/>
+  <!-- Label -->
+  <g transform="translate(88, 12)">
+    <text x="0" y="16" font-family="'Montserrat', sans-serif" font-weight="900" font-size="13" fill="#FFFFFF" letter-spacing="0.5">IMMOBILIER <tspan fill="#F2D27A">&amp;</tspan> SERVICES</text>
+    <text x="0" y="32" font-family="'Montserrat', sans-serif" font-weight="700" font-size="8" fill="#CBD5E1" letter-spacing="1.5">MAHALAKSHMI BUSINESS CENTER</text>
+    <text x="0" y="46" font-family="'Brush Script MT', cursive, sans-serif" font-size="13" fill="#F2D27A" font-style="italic">Votre partenaire de confiance !</text>
+  </g>
+</svg>

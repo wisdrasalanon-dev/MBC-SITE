@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D27A" />
+      <stop offset="50%" stop-color="#D4A72C" />
+      <stop offset="100%" stop-color="#AA7F18" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1452D6" />
+      <stop offset="100%" stop-color="#0B3FA8" />
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA2E3A" />
+      <stop offset="100%" stop-color="#B8141F" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0A1F4D" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Buildings and Roof Architectural Silhouette in Gold -->
+  <g transform="translate(18, 12)" filter="url(#softShadow)">
+    <!-- Roof Gable Line -->
+    <path d="M 10 75 L 75 18 L 140 75" fill="none" stroke="url(#goldGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Chimney / Crest Accent -->
+    <path d="M 75 18 L 75 6 M 68 12 L 82 12" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" />
+    <!-- Building Silhouettes behind letters -->
+    <rect x="35" y="42" width="22" height="35" fill="url(#goldGrad)" opacity="0.35" rx="1"/>
+    <rect x="62" y="30" width="26" height="47" fill="url(#goldGrad)" opacity="0.45" rx="1"/>
+    <rect x="93" y="45" width="22" height="32" fill="url(#goldGrad)" opacity="0.35" rx="1"/>
+    <!-- Windows dots in buildings -->
+    <circle cx="46" cy="50" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="46" cy="58" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="75" cy="40" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="75" cy="48" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="75" cy="56" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="104" cy="53" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="104" cy="61" r="1.8" fill="#FFFFFF" opacity="0.8"/>
+
+    <!-- Letter M (Royal Blue) -->
+    <text x="18" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#blueGrad)">M</text>
+    <!-- Letter B (MBC Red) -->
+    <text x="68" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#redGrad)">B</text>
+    <!-- Letter C (MBC Gold) -->
+    <text x="114" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#goldGrad)">C</text>
+  </g>
+
+  <!-- Vertical Golden Separator Line -->
+  <line x1="185" y1="28" x2="185" y2="165" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Corporate Typography (Right Side) -->
+  <g transform="translate(205, 30)">
+    <!-- Subtitle: MAHALAKSHMI BUSINESS CENTER -->
+    <text x="0" y="24" font-family="'Montserrat', sans-serif" font-weight="700" font-size="13" letter-spacing="4.5" fill="#5A657D">MAHALAKSHMI BUSINESS CENTER</text>
+    
+    <!-- Main Company Name: MBC IMMOBILIER & SERVICES -->
+    <text x="0" y="58" font-family="'Montserrat', sans-serif" font-weight="900" font-size="25" fill="#0A1F4D" letter-spacing="0.5">
+      <tspan fill="#0B3FA8">MBC</tspan> <tspan fill="#0A1F4D">IMMOBILIER</tspan> <tspan fill="#D4A72C">&amp;</tspan> <tspan fill="#0A1F4D">SERVICES</tspan>
+    </text>
+    <text x="0" y="80" font-family="'Montserrat', sans-serif" font-weight="600" font-size="11" fill="#718096" letter-spacing="2.5">SARL • COTONOU - RÉPUBLIQUE DU BÉNIN</text>
+
+    <!-- Script Signature: Votre partenaire de confiance ! -->
+    <g transform="translate(0, 115)">
+      <line x1="0" y1="-8" x2="360" y2="-8" stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.45"/>
+      <text x="2" y="14" font-family="'Brush Script MT', 'Great Vibes', 'Allura', cursive, sans-serif" font-size="28" fill="#D4A72C" font-style="italic">Votre partenaire de confiance !</text>
+    </g>
+  </g>
+</svg>

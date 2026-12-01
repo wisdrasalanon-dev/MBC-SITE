@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "lang": "en",
+    "siteName": "MBC IMMOBILIER & SERVICES SARL",
+    "tagline": "A comprehensive vision, six departments, one single partner.",
+    "signature": "Your trusted partner!",
+    "internalMotto": "Vision • Strategy • Control • Development",
+    "homeTitle": "MBC Immobilier & Services – Real Estate, Construction and Services in Benin | Diaspora",
+    "homeDescription": "Benin's premier multi-service corporate group. Turnkey real estate, civil construction, commercial cleaning, travel management, executive vehicle rentals, and digital agency solutions for individuals, corporations, and the overseas diaspora."
+  },
+  "nav": {
+    "home": "Home",
+    "immobilier": "Real Estate",
+    "realEstateMenu": {
+      "overview": "Real Estate Overview",
+      "buy": "Buy Land or Property",
+      "build": "Architectural Design & Build",
+      "rentManage": "Leasing & Management",
+      "rentalManagement": "Rental Management & Guaranteed Rent",
+      "diaspora": "Special Diaspora Program"
+    },
+    "services": "Our Departments",
+    "servicesMenu": {
+      "btp": "Construction & Civil Works",
+      "nettoyage": "Cleaning & Maintenance",
+      "voyages": "Travel & Tourism",
+      "vehicules": "Vehicle Rental",
+      "communication": "Communication & Digital"
+    },
+    "about": "About Us",
+    "contact": "Contact",
+    "diaspora": "Diaspora",
+    "quoteCta": "Request a Quote",
+    "whatsappCta": "Chat on WhatsApp",
+    "menuToggle": "Menu",
+    "closeMenu": "Close"
+  },
+  "hero": {
+    "badge": "REAL ESTATE & SERVICES · BENIN",
+    "titlePrefix": "Your projects deserve a ",
+    "titleHighlight": "trusted partner.",
+    "subtitle": "Real estate, construction, professional cleaning, travel, executive car rental, and digital communication: six expert departments, one dedicated team, in Benin and for the overseas diaspora.",
+    "btnQuote": "Request a Quote",
+    "btnWhatsapp": "Chat on WhatsApp",
+    "reassurance": {
+      "singleContact": "Single dedicated contact",
+      "transparentTracking": "Transparent oversight",
+      "remoteSupport": "Seamless remote management for the diaspora"
+    }
+  },
+  "projectFinder": {
+    "title": "Do you have a project?",
+    "subtitle": "Tell us what you need, and we will immediately connect you with the specialized department.",
+    "options": {
+      "buy": "Buy land or property",
+      "build": "Construct a building",
+      "rent": "Lease or manage my property",
+      "clean": "Cleaning & maintenance",
+      "travel": "Travel & flight booking",
+      "car": "Car rental with/without chauffeur",
+      "digital": "Website & digital branding"
+    }
+  },
+  "departmentsSection": {
+    "tag": "MULTIDISCIPLINARY EXPERTISE",
+    "title": "Our Six Specialized Departments",
+    "subtitle": "A structured corporate ecosystem designed to rigorously handle your personal investments and corporate requirements in West Africa.",
+    "cardLink": "Explore Department"
+  },
+  "journeyAtoZ": {
+    "tag": "TURNKEY PROPERTY LIFECYCLE",
+    "title": "From A to Z: Your Assets in Expert Hands",
+    "subtitle": "A secure, end-to-end investment journey to acquire, build, optimize, and monetize your property in Benin.",
+    "steps": [
+      {
+        "name": "BUY",
+        "desc": "Identification of verified titled plots and secure notary validation"
+      },
+      {
+        "name": "SECURE",
+        "desc": "Rigorous cadastral auditing and official title deed registrations"
+      },
+      {
+        "name": "BUILD",
+        "desc": "Architectural blueprints, firm BOQs, and strict technical supervision"
+      },
+      {
+        "name": "FIT OUT",
+        "desc": "Post-construction detailing, finishes, and interior styling"
+      },
+      {
+        "name": "LEASE",
+        "desc": "Targeted marketing, tenant background screening, and compliant leases"
+      },
+      {
+        "name": "MANAGE",
+        "desc": "Punctual rent collection, building upkeep, and periodic reports"
+      },
+      {
+        "name": "MONETIZE",
+        "desc": "Yield optimization and continuous long-term capital appreciation"
+      }
+    ]
+  },
+  "fixedRentHighlight": {
+    "badge": "MBC INNOVATION · IDEAL FOR DIASPORA",
+    "title": "Guaranteed Fixed Rent Package",
+    "punchline": "Predictable guaranteed income. We assume the agreed rental risk.",
+    "explanation": "No more anxiety over tenant vacancies or payment defaults. MBC appraises your property, agrees on a contractual fixed monthly payout, and remits your rental income on time every month.",
+    "exampleCard": {
+      "title": "Real-World Illustrative Example",
+      "amount": "150,000 FCFA",
+      "period": "/ month",
+      "legend": "Fixed contractual income remitted to property owner",
+      "scenario": "Even if the residence undergoes temporary tenant turnover or occupant payment delay, your agreed payout is maintained (per contract).",
+      "disclaimer": "Subject to prior physical property appraisal and specific terms set out in individual contract."
+    },
+    "btnEstimate": "Get My Property Evaluated",
+    "btnCompare": "Compare Both Packages"
+  },
+  "diasporaSection": {
+    "tag": "LIVING ABROAD?",
+    "title": "Your Assets in Benin, Managed with Uncompromising Rigor",
+    "subtitle": "Residing in the United States, Canada, France, Belgium, Germany, or the UK? Your investments require reliable, transparent boots on the ground.",
+    "points": [
+      "Purchase verified and registered land without needing to travel",
+      "Track your construction site in real time with high-definition photos and videos",
+      "Lease out your property and delegate daily management to trusted specialists",
+      "Receive guaranteed monthly returns directly into your bank account"
+    ],
+    "quote": "“You live abroad. Your legacy is in Benin. MBC is your trusted partner on the ground.”",
+    "btnDiscover": "Explore Diaspora Program",
+    "btnScheduleCall": "Connect on WhatsApp"
+  },
+  "whyChoose": {
+    "tag": "COMMITMENT & EXCELLENCE",
+    "title": "Why Choose MBC IMMOBILIER & SERVICES?",
+    "subtitle": "A structured corporate framework designed to deliver total peace of mind, legal safety, and significant time savings.",
+    "pillars": [
+      {
+        "title": "Single Point of Contact",
+        "desc": "No dealing with disorganized middlemen. A single dedicated account manager orchestrates your requirements across all six departments."
+      },
+      {
+        "title": "Integrated Comprehensive Service",
+        "desc": "From bare land acquisition all the way to rental monetization, deep cleaning, personal travel, and company fleet rental."
+      },
+      {
+        "title": "Two Rental Management Models",
+        "desc": "Choose Classic Management for hands-on market tracking, or Guaranteed Fixed Rent for absolute predictability and serenity."
+      },
+      {
+        "title": "Engineered for the Diaspora",
+        "desc": "Processes built for overseas clients: video consultations, flexible timezone coordination, and full financial transparency."
+      },
+      {
+        "title": "Absolute Transparency",
+        "desc": "Written contracts, verified receipts, binding estimates, and regular detailed accounting reports."
+      },
+      {
+        "title": "Long-Term Wealth Creation",
+        "desc": "We do not sell one-off transactions; we protect and grow your legacy and capital value over decades."
+      }
+    ]
+  },
+  "howItWorks": {
+    "tag": "SIMPLE & TRANSPARENT PROCESS",
+    "title": "How to start your project?",
+    "subtitle": "Four clear steps to bring your vision to life with complete peace of mind.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Tell us your need",
+        "desc": "Fill in the online form or reach us directly on WhatsApp in just a few clicks."
+      },
+      {
+        "num": "02",
+        "title": "We study your project",
+        "desc": "Our experts analyse your expectations, technical feasibility, budget and legal framework."
+      },
+      {
+        "num": "03",
+        "title": "Clear proposal & contract",
+        "desc": "You receive a detailed quote with no hidden fees and a fully transparent contractual framework."
+      },
+      {
+        "num": "04",
+        "title": "Execution & remote follow-up",
+        "desc": "MBC handles everything on the ground and keeps you informed in real time at every stage."
+      }
+    ]
+  },
+  "realisations": {
+    "tag": "COMPLETED PORTFOLIO",
+    "title": "Our Completed Projects",
+    "subtitle": "Explore our recent real estate developments and construction projects in Benin.",
+    "emptyMessage": "No public portfolio items currently listed."
+  },
+  "ctaFinal": {
+    "title": "Your investments deserve support that matches your ambitions.",
+    "subtitle": "Connect with the advisors at MBC IMMOBILIER & SERVICES SARL today.",
+    "btnQuote": "Request My Free Quote",
+    "btnWhatsapp": "Chat on WhatsApp"
+  },
+  "forms": {
+    "common": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "e.g. John Mensah",
+      "phone": "Phone / WhatsApp",
+      "phonePlaceholder": "e.g. +1 514..., +1 202..., +33 6...",
+      "country": "Country of Residence",
+      "countryPlaceholder": "e.g. USA, Canada, France, Benin...",
+      "email": "Email Address (optional)",
+      "emailPlaceholder": "e.g. contact@domain.com",
+      "message": "Project Details or Specific Requirements",
+      "messagePlaceholder": "Describe your project timeline, specific needs, or any questions...",
+      "consent": "I agree to be contacted by MBC IMMOBILIER & SERVICES regarding my inquiry.",
+      "btnWhatsapp": "Send via WhatsApp",
+      "btnEmail": "Send via Email",
+      "requiredIndicator": "*",
+      "submitting": "Preparing your message...",
+      "successTitle": "Thank you! Your request is ready to send.",
+      "successMessage": "An MBC senior advisor will respond promptly via WhatsApp or email.",
+      "errorRequired": "Please fill in the required fields and accept the contact terms."
+    },
+    "immobilier": {
+      "title": "Real Estate Project Inquiry",
+      "projectType": "Project Nature",
+      "types": [
+        "Buy a land plot",
+        "Buy a house / villa",
+        "Rent an apartment or office",
+        "Sell my real estate property",
+        "Delegate property rental management",
+        "Request property valuation",
+        "Complete turnkey rental investment"
+      ],
+      "cityZone": "Preferred City or Neighborhood in Benin",
+      "cityZonePlaceholder": "e.g. Cotonou (Haie Vive, Cadjehoun, Fidjrosse), Calavi, Ouidah...",
+      "budget": "Estimated Budget Range",
+      "budgetPlaceholder": "e.g. 25,000 USD, 50,000 EUR, or monthly rent...",
+      "formula": "Preferred Management Model (if leasing)",
+      "formulas": [
+        "Package 1: MBC Classic Management",
+        "Package 2: MBC Guaranteed Fixed Rent",
+        "I would like professional advice"
+      ]
+    },
+    "gestionLocative": {
+      "title": "Get Property Evaluated for Rental Management",
+      "propertyType": "Property Type",
+      "propertyTypes": [
+        "Private detached villa",
+        "Multi-unit apartment building",
+        "Single residential apartment",
+        "Furnished executive rental",
+        "Commercial office building"
+      ],
+      "neighborhood": "Location Neighborhood and City",
+      "neighborhoodPlaceholder": "e.g. Cotonou Fidjrosse, Haie Vive, Calavi...",
+      "roomsCount": "Number of Rooms / Units",
+      "roomsPlaceholder": "e.g. 4-bedroom villa, or 8-unit apartment complex...",
+      "condition": "General Property Condition",
+      "conditions": [
+        "Brand new / Recently completed",
+        "Excellent condition",
+        "Good functional condition",
+        "Requires renovation"
+      ],
+      "currentRent": "Current or Target Monthly Rent",
+      "currentRentPlaceholder": "e.g. 350 USD / 200,000 FCFA / month",
+      "formulaChoice": "Preferred Management Package",
+      "formulaOptions": [
+        "MBC Guaranteed Fixed Rent (total peace of mind)",
+        "MBC Classic Management (market yield control)",
+        "To be evaluated together"
+      ]
+    },
+    "btp": {
+      "title": "Submit Construction / Civil Project",
+      "workType": "Construction Scope",
+      "workTypes": [
+        "New villa or family residence",
+        "Multi-story apartment building",
+        "Renovation & structural upgrade",
+        "Engineering study & blueprints",
+        "Remote construction site supervision"
+      ],
+      "location": "Project Location (City / Area)",
+      "locationPlaceholder": "e.g. Abomey-Calavi, Cotonou, Ouidah...",
+      "surface": "Plot Surface / Footprint Area",
+      "surfacePlaceholder": "e.g. 500 m², 1000 m²...",
+      "budget": "Estimated Budget Range",
+      "budgetPlaceholder": "e.g. 60,000 USD, 50,000 EUR...",
+      "timeline": "Target Start Date",
+      "timelinePlaceholder": "e.g. Immediately, in 3 months, in 6 months..."
+    },
+    "nettoyage": {
+      "title": "Request Cleaning & Upkeep Quote",
+      "spaceType": "Premises Type",
+      "spaceTypes": [
+        "Private house or villa",
+        "Corporate office or agency",
+        "Post-construction deep clean",
+        "Move-in / Move-out turnover",
+        "Condominium common areas"
+      ],
+      "surface": "Approximate Surface Area (m² / sq ft)",
+      "surfacePlaceholder": "e.g. 200 m², 2,000 sq ft...",
+      "frequency": "Desired Cleaning Frequency",
+      "frequencies": [
+        "One-off deep clean",
+        "Weekly maintenance",
+        "Monthly recurring",
+        "Annual corporate contract"
+      ],
+      "preferredDate": "Preferred Service Date",
+      "preferredDatePlaceholder": "e.g. Next Monday, mid-month..."
+    },
+    "voyages": {
+      "title": "Submit Flight & Travel Request",
+      "origin": "Departure City",
+      "originPlaceholder": "e.g. Montreal (YUL), New York (JFK), Paris (CDG), Cotonou...",
+      "destination": "Destination City",
+      "destinationPlaceholder": "e.g. Cotonou, Paris, Toronto, Dubai, Brussels...",
+      "dates": "Travel Dates (Roundtrip / One-way)",
+      "datesPlaceholder": "e.g. July 10 to August 20, 2026...",
+      "travelers": "Number of Passengers",
+      "travelersPlaceholder": "e.g. 2 adults, 2 children...",
+      "cabin": "Travel Class",
+      "cabins": [
+        "Economy Class",
+        "Premium Economy",
+        "Business Class"
+      ],
+      "hotelNeed": "Hotel or Serviced Accommodation Needed?",
+      "hotelOptions": [
+        "Yes, please arrange hotel booking",
+        "No, flights only"
+      ]
+    },
+    "vehicules": {
+      "title": "Submit Vehicle Reservation Request",
+      "category": "Vehicle Category",
+      "categories": [
+        "Executive luxury sedan",
+        "Premium 4x4 SUV",
+        "Economy city compact",
+        "Passenger minivan for delegations"
+      ],
+      "chauffeur": "Chauffeur Preference",
+      "chauffeurOptions": [
+        "With professional MBC vetted chauffeur",
+        "Self-drive (without chauffeur)"
+      ],
+      "duration": "Rental Duration and Dates",
+      "durationPlaceholder": "e.g. Dec 15 to Jan 5 (3 weeks)...",
+      "pickupCity": "Pickup Location",
+      "pickupCityPlaceholder": "e.g. Cotonou Airport, Hotel, Residence..."
+    },
+    "communication": {
+      "title": "Submit Digital & Branding Project",
+      "business": "Company or Brand Name",
+      "businessPlaceholder": "e.g. Consulting firm, retail brand, hospitality...",
+      "service": "Primary Service Needed",
+      "services": [
+        "Corporate or institutional website development",
+        "Logo design and comprehensive brand style guide",
+        "Print & digital collateral (brochures, business cards)",
+        "Social media strategy and management",
+        "Digital marketing & targeted ad campaigns",
+        "Complete brand launch package"
+      ],
+      "timeline": "Target Launch Date",
+      "timelinePlaceholder": "e.g. 3 to 4 weeks, flexible...",
+      "budget": "Estimated Budget Range",
+      "budgetPlaceholder": "e.g. 1,000 USD to 3,000 USD..."
+    },
+    "diaspora": {
+      "title": "Custom Diaspora Project Request",
+      "country": "Your Current Country of Residence",
+      "countryPlaceholder": "e.g. United States, Canada, France, Germany, UK...",
+      "projectNature": "Planned Project in Benin",
+      "projectOptions": [
+        "Purchase verified titled land in Benin",
+        "Build a custom home or apartment complex remotely",
+        "Enroll existing property in Guaranteed Fixed Rent package",
+        "Reserve vehicle and vacation package for upcoming trip",
+        "Establish a business or corporate website in Benin"
+      ],
+      "horizon": "Target Timeline",
+      "horizonPlaceholder": "e.g. Immediate, next 3 months, later in 2026..."
+    }
+  },
+  "footer": {
+    "about": "MBC IMMOBILIER & SERVICES SARL (Mahalakshmi Business Center) is Benin's premier multi-service group based in Cotonou, partnering with individuals, corporations, real estate investors, and members of the global diaspora.",
+    "motto": "Vision • Strategy • Control • Development",
+    "quickLinks": "Quick Navigation",
+    "departments": "Our Six Departments",
+    "contact": "Contact & Headquarters",
+    "phone": "Phone Numbers",
+    "email": "Email",
+    "legalNotice": "Legal Notice",
+    "privacy": "Privacy Policy",
+    "rights": "All rights reserved.",
+    "designedFor": "Built with uncompromising standards for Benin and its global diaspora."
+  },
+  "whatsappTemplates": {
+    "immobilier": "Hello MBC, new inquiry — REAL ESTATE\n• Requirement: {besoin}\n• Property type: {type}\n• City / neighborhood: {ville}\n• Budget: {budget}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "gestionLocative": "Hello MBC, new inquiry — RENTAL MANAGEMENT\n• Property type: {type}\n• Neighborhood: {ville}\n• Units/Rooms: {pieces}\n• Current rent: {loyer}\n• Package: {formule}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "btp": "Hello MBC, new inquiry — CONSTRUCTION & CIVIL WORKS\n• Project scope: {type}\n• Location: {ville}\n• Surface: {surface}\n• Budget: {budget}\n• Timeline: {delai}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "nettoyage": "Hello MBC, new inquiry — CLEANING & MAINTENANCE\n• Facility type: {type}\n• Surface: {surface}\n• Frequency: {frequence}\n• Preferred date: {date}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "voyages": "Hello MBC, new inquiry — TRAVEL & TOURISM\n• Departure: {depart}\n• Destination: {destination}\n• Dates: {dates}\n• Passengers: {voyageurs}\n• Cabin: {classe}\n• Hotel needed: {hotel}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "vehicules": "Hello MBC, new inquiry — VEHICLE RENTAL\n• Category: {categorie}\n• Chauffeur: {chauffeur}\n• Dates/Duration: {dates}\n• Pickup city: {ville}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "communication": "Hello MBC, new inquiry — COMMUNICATION & DIGITAL\n• Business: {entreprise}\n• Service needed: {prestation}\n• Timeline: {delai}\n• Budget: {budget}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "diaspora": "Hello MBC, new inquiry — DIASPORA PROGRAM\n• Country of residence: {pays}\n• Project scope: {projet}\n• Timeline: {delai}\n• Name: {nom}\n• Phone: {tel}\n• Message: {message}"
+  }
+}

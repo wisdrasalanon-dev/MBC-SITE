@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0BE" />
+      <stop offset="50%" stop-color="#F2D27A" />
+      <stop offset="100%" stop-color="#D4A72C" />
+    </linearGradient>
+    <linearGradient id="blueGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="redGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F87171" />
+      <stop offset="100%" stop-color="#DC2626" />
+    </linearGradient>
+  </defs>
+
+  <!-- Buildings and Roof Silhouette -->
+  <g transform="translate(18, 12)">
+    <path d="M 10 75 L 75 18 L 140 75" fill="none" stroke="url(#goldGradDark)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 75 18 L 75 6 M 68 12 L 82 12" stroke="url(#goldGradDark)" stroke-width="3" stroke-linecap="round" />
+    <rect x="35" y="42" width="22" height="35" fill="url(#goldGradDark)" opacity="0.4" rx="1"/>
+    <rect x="62" y="30" width="26" height="47" fill="url(#goldGradDark)" opacity="0.5" rx="1"/>
+    <rect x="93" y="45" width="22" height="32" fill="url(#goldGradDark)" opacity="0.4" rx="1"/>
+
+    <text x="18" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#blueGradDark)">M</text>
+    <text x="68" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#redGradDark)">B</text>
+    <text x="114" y="125" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="62" fill="url(#goldGradDark)">C</text>
+  </g>
+
+  <!-- Golden Separator -->
+  <line x1="185" y1="28" x2="185" y2="165" stroke="url(#goldGradDark)" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Corporate Typography -->
+  <g transform="translate(205, 30)">
+    <text x="0" y="24" font-family="'Montserrat', sans-serif" font-weight="700" font-size="13" letter-spacing="4.5" fill="#E2E8F0">MAHALAKSHMI BUSINESS CENTER</text>
+    <text x="0" y="58" font-family="'Montserrat', sans-serif" font-weight="900" font-size="25" fill="#FFFFFF" letter-spacing="0.5">
+      <tspan fill="#60A5FA">MBC</tspan> <tspan fill="#FFFFFF">IMMOBILIER</tspan> <tspan fill="#F2D27A">&amp;</tspan> <tspan fill="#FFFFFF">SERVICES</tspan>
+    </text>
+    <text x="0" y="80" font-family="'Montserrat', sans-serif" font-weight="600" font-size="11" fill="#CBD5E1" letter-spacing="2.5">SARL • COTONOU - RÉPUBLIQUE DU BÉNIN</text>
+    <g transform="translate(0, 115)">
+      <line x1="0" y1="-8" x2="360" y2="-8" stroke="url(#goldGradDark)" stroke-width="1.2" opacity="0.45"/>
+      <text x="2" y="14" font-family="'Brush Script MT', 'Great Vibes', 'Allura', cursive, sans-serif" font-size="28" fill="#F2D27A" font-style="italic">Votre partenaire de confiance !</text>
+    </g>
+  </g>
+</svg>

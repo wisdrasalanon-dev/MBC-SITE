@@ -1,0 +1,411 @@
+{
+  "immobilier": {
+    "titleFR": "Immobilier — Votre patrimoine de A à Z",
+    "titleEN": "Real Estate — Your assets from A to Z",
+    "subtitleFR": "Acquérir, protéger, valoriser et rentabiliser votre patrimoine au Bénin.",
+    "subtitleEN": "Acquire, secure, enhance, and monetize your real estate in Benin.",
+    "steps": [
+      {
+        "step": 1,
+        "titleFR": "Recherche et acquisition de terrains",
+        "titleEN": "Land Search & Acquisition",
+        "summaryFR": "Acheter en toute sécurité, même à distance depuis la diaspora.",
+        "summaryEN": "Safely purchase land in Benin, even remotely from the diaspora.",
+        "servicesFR": [
+          "Recherche ciblée de parcelles selon vos critères et votre budget",
+          "Visites physiques préalables et géolocalisation précise",
+          "Examen préliminaire minutieux des documents fonciers",
+          "Coordination rigoureuse des vérifications auprès des administrations compétentes",
+          "Accompagnement et coordination avec les notaires jusqu'à la signature de l'acte authentique",
+          "Possibilité d'achat et de procuration 100 % sécurisés à distance"
+        ],
+        "servicesEN": [
+          "Targeted land searches tailored to your requirements and budget",
+          "On-site property inspections and precise GPS verification",
+          "Preliminary title and deed legal documentation reviews",
+          "Rigorous cross-checking with relevant land administration registries",
+          "Full coordination with notary offices through final deed execution",
+          "100% secure remote acquisition and legal power of attorney options"
+        ]
+      },
+      {
+        "step": 2,
+        "titleFR": "Conception et construction de bâtiments",
+        "titleEN": "Building Design & Construction",
+        "summaryFR": "De l'esquisse architecturale à la remise solennelle des clés.",
+        "summaryEN": "From preliminary architectural sketches to formal handover of keys.",
+        "servicesFR": [
+          "Étude de faisabilité technique et budgétaire",
+          "Conception des plans d'architecte et modèles 3D personnalisés",
+          "Établissement des devis quantitatifs et estimatifs détaillés (DQE)",
+          "Sélection rigoureuse des techniciens, ingénieurs et entreprises qualifiées",
+          "Supervision régulière du chantier et contrôle rigoureux des dépenses",
+          "Rapports d'avancement détaillés avec photos et vidéos géolocalisées",
+          "Maisons individuelles, villas d'architecte, immeubles R+N, appartements locatifs et bureaux"
+        ],
+        "servicesEN": [
+          "Technical feasibility and comprehensive budgetary analysis",
+          "Custom architectural blueprints, engineering designs, and 3D mockups",
+          "Detailed bills of quantities and transparent cost breakdowns",
+          "Vetting and selection of certified contractors and licensed engineers",
+          "Rigorous on-site technical supervision and expense audits",
+          "Regular timestamped progress reports with high-res photos and video updates",
+          "Private residences, luxury villas, apartment complexes, rental units, and commercial offices"
+        ]
+      },
+      {
+        "step": 3,
+        "titleFR": "Aménagement, nettoyage et valorisation",
+        "titleEN": "Fit-Out, Cleaning & Property Staging",
+        "summaryFR": "Préparer votre bien pour maximiser sa valeur locative et patrimoniale.",
+        "summaryEN": "Preparing your property to maximize rental yield and asset valuation.",
+        "servicesFR": [
+          "Nettoyage professionnel approfondi après construction ou fin de travaux",
+          "Nettoyage minutieux et désinfection avant ou après bail locatif",
+          "Aménagement intérieur, agencement d'espaces et conseils en décoration",
+          "Préparation et ameublement haut de gamme de logements meublés",
+          "Petites réparations, reprises de peinture et maintenance préventive",
+          "Shooting photographique professionnel pour valoriser l'annonce",
+          "Organisation des visites physiques pour les candidats locataires ou acheteurs"
+        ],
+        "servicesEN": [
+          "Professional post-construction and handover deep cleaning",
+          "Turnover cleaning, detailing, and sanitation between tenant tenancies",
+          "Interior design, spatial layout optimization, and aesthetic consultation",
+          "Furnishing and preparation of premium furnished apartments and short-stay units",
+          "Touch-up painting, minor repairs, and proactive preventative maintenance",
+          "High-definition photography and staging to maximize listing appeal",
+          "Professional candidate screening and guided property viewings"
+        ]
+      },
+      {
+        "step": 4,
+        "titleFR": "Commercialisation et mise en location",
+        "titleEN": "Marketing & Tenant Placement",
+        "summaryFR": "Trouver des locataires solvables et sécuriser la relation contractuelle.",
+        "summaryEN": "Securing creditworthy tenants and protecting contractual agreements.",
+        "servicesFR": [
+          "Estimation du loyer optimal selon les réalités du marché local",
+          "Rédaction d'annonces valorisantes et diffusion multicanale ciblée",
+          "Sélection rigoureuse des dossiers de candidature et vérification de solvabilité",
+          "Négociation des conditions d'entrée et rédaction du contrat de bail conforme",
+          "Réalisation d'un état des lieux d'entrée contradictoire et détaillé",
+          "Encaissement de la caution / dépôt de garantie et remise officielle des clés"
+        ],
+        "servicesEN": [
+          "Optimal market rental valuation based on granular local market data",
+          "Strategic multi-channel marketing campaigns and targeted tenant outreach",
+          "Rigorous candidate vetting, income verification, and solvency checks",
+          "Lease drafting strictly compliant with Beninese commercial and civil law",
+          "Comprehensive inventory and condition assessment upon tenant check-in",
+          "Security deposit collection, receipt issuance, and formal key handover"
+        ]
+      },
+      {
+        "step": 5,
+        "titleFR": "Gestion locative professionnelle",
+        "titleEN": "Professional Rental Property Management",
+        "summaryFR": "Déléguez l'intendance au quotidien et encaissez vos revenus sereinement.",
+        "summaryEN": "Delegate daily oversight and receive your rental income hassle-free.",
+        "servicesFR": [
+          "Gestion administrative continue et relation quotidienne avec les locataires",
+          "Collecte mensuelle des loyers et suivi rigoureux des encaissements",
+          "Relances systématiques et gestion des démarches amiables en cas de retard",
+          "Supervision des charges courantes et entretien technique régulier du bien",
+          "Gestion des renouvellements de baux et congés locatifs",
+          "Traitement rapide des réclamations locataires et suivi des réparations",
+          "Envoi de comptes rendus de gestion clairs et périodiques"
+        ],
+        "servicesEN": [
+          "Ongoing administrative management and daily tenant communication",
+          "Timely monthly rent collection and comprehensive payment tracking",
+          "Systematic follow-ups and diplomatic dispute resolution protocols",
+          "Oversight of building utilities, routine upkeep, and maintenance contractors",
+          "Lease extension negotiations, amendments, and vacancy management",
+          "Responsive repair dispatching and tenant query resolution",
+          "Transparent periodic management reports detailing rents and expenditures"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "id": "formule-a",
+        "nameFR": "Formule A — Acquisition & Sécurisation",
+        "nameEN": "Package A — Land Acquisition & Security",
+        "descFR": "Idéal pour acquérir une parcelle certifiée et sécuriser vos titres de propriété.",
+        "descEN": "Tailored for purchasing verified land plots and securing definitive ownership titles."
+      },
+      {
+        "id": "formule-b",
+        "nameFR": "Formule B — Construction & Valorisation",
+        "nameEN": "Package B — Construction & Enhancement",
+        "descFR": "Conception technique, construction d'immeuble ou villa et suivi à distance.",
+        "descEN": "Technical architectural planning, residential construction, and remote project oversight."
+      },
+      {
+        "id": "formule-c",
+        "nameFR": "Formule C — Investissement Locatif Complet",
+        "nameEN": "Package C — Complete Turnkey Rental Investment",
+        "descFR": "Du terrain nu jusqu'à l'encaissement régulier de vos revenus locatifs mensuels.",
+        "descEN": "From bare land acquisition all the way to steady monthly rental payouts."
+      }
+    ],
+    "legalNoticeFR": "Les opérations foncières et missions réglementées sont réalisées avec l'intervention des professionnels habilités (notaires, géomètres experts, architectes agréés), dans le strict respect des règles applicables en République du Bénin.",
+    "legalNoticeEN": "Land transactions and regulated legal acts are conducted strictly in partnership with licensed professionals (notaries, certified land surveyors, registered architects) in accordance with the laws of the Republic of Benin."
+  },
+  "gestionLocative": {
+    "titleFR": "Deux Formules de Gestion Locative",
+    "titleEN": "Two Rental Management Packages",
+    "introFR": "Parce que chaque propriétaire a des attentes et une sensibilité au risque différentes, MBC propose deux formules claires et transparentes.",
+    "introEN": "Because every property owner has unique expectations and risk tolerance, MBC provides two transparent and structured packages.",
+    "formule1": {
+      "name": "MBC GESTION CLASSIQUE",
+      "taglineFR": "Nous gérons votre bien pour votre compte.",
+      "taglineEN": "We manage your property on your behalf.",
+      "badgeFR": "MAÎTRISE COMPLÈTE",
+      "badgeEN": "FULL CONTROL",
+      "pointsFR": [
+        "Mandat de gestion transparent formalisé par contrat",
+        "Rapport périodique détaillé (logements, locataires, loyers prévus et encaissés, retards, dépenses)",
+        "Reversement des loyers effectivement encaissés, déduction faite des honoraires et frais convenus",
+        "Relances et démarches amiables systématiques en cas d'impayé",
+        "Le risque d'impayé ou de vacance reste au propriétaire sauf accord distinct",
+        "Vous gardez la maîtrise de votre bien et de ses revenus"
+      ],
+      "pointsEN": [
+        "Transparent management mandate established under a clear contract",
+        "Detailed periodic reporting (units, tenants, anticipated vs collected rents, expenses)",
+        "Remittance of actual rents collected, minus agreed management fees and expenses",
+        "Systematic reminder procedures and proactive amicable recovery upon payment delay",
+        "Vacancy and default risks remain with the owner unless otherwise agreed",
+        "You maintain full strategic control over your property and income"
+      ]
+    },
+    "formule2": {
+      "name": "MBC LOYER FIXE GARANTI",
+      "taglineFR": "Vous connaissez votre revenu. Nous prenons en charge le risque locatif convenu.",
+      "taglineEN": "Predictable guaranteed income. We assume the agreed rental risk.",
+      "badgeFR": "IDÉAL POUR LA DIASPORA",
+      "badgeEN": "IDEAL FOR DIASPORA",
+      "pointsFR": [
+        "Évaluation préalable rigoureuse du bien et de son attractivité locative",
+        "Fixation d'un montant mensuel fixe convenu contractuellement",
+        "Paiement fixe maintenu même en cas de logement temporairement vacant ou d'impayé locataire (selon contrat)",
+        "Contrat de location principale ou de mise à disposition autorisant la sous-location",
+        "Sélection rigoureuse des biens éligibles (emplacement, état, marché, entretien)",
+        "Sous réserve d'évaluation du bien et des conditions prévues au contrat individuel"
+      ],
+      "pointsEN": [
+        "Thorough preliminary evaluation of property location and rental market appeal",
+        "Contractual agreement on a predetermined steady monthly payment amount",
+        "Guaranteed monthly payment maintained even during tenant vacancy or arrears (per contract)",
+        "Master lease agreement granting licensed subleasing authorization",
+        "Selective eligibility criteria (prime neighborhood, solid condition, proven demand)",
+        "Subject to professional property appraisal and terms specified in individual contract"
+      ]
+    },
+    "comparison": [
+      {
+        "criteriaFR": "Relation contractuelle",
+        "criteriaEN": "Contractual Relationship",
+        "formule1FR": "Mandat de gestion immobilière pour compte d'autrui",
+        "formule1EN": "Property management mandate on owner's behalf",
+        "formule2FR": "Bail principal / contrat de mise à disposition avec sous-location autorisée",
+        "formule2EN": "Master lease / operational agreement with authorized subleasing"
+      },
+      {
+        "criteriaFR": "Montant versé au propriétaire",
+        "criteriaEN": "Amount Paid to Owner",
+        "formule1FR": "Loyers réels encaissés moins honoraires de gestion convenus",
+        "formule1EN": "Actual collected rents minus agreed agency management fee",
+        "formule2FR": "Montant fixe mensuel convenu à l'avance",
+        "formule2EN": "Fixed predetermined monthly amount agreed in contract"
+      },
+      {
+        "criteriaFR": "Logement vacant",
+        "criteriaEN": "Vacant Property Risk",
+        "formule1FR": "Pas de loyer reversé durant la période de vacance",
+        "formule1EN": "No payout generated during tenant vacancy periods",
+        "formule2FR": "Paiement fixe convenu maintenu (selon contrat)",
+        "formule2EN": "Agreed fixed payout maintained (subject to contract terms)"
+      },
+      {
+        "criteriaFR": "Impayés de loyer",
+        "criteriaEN": "Tenant Rent Default",
+        "formule1FR": "Démarches amiables assurées par MBC, risque supporté par le propriétaire",
+        "formule1EN": "MBC handles amicable collection, default risk borne by owner",
+        "formule2FR": "Pris en charge par MBC selon les termes du contrat",
+        "formule2EN": "Absorbed by MBC in accordance with contract terms"
+      },
+      {
+        "criteriaFR": "Gestion des locataires",
+        "criteriaEN": "Tenant Management",
+        "formule1FR": "MBC sélectionne et gère au nom du propriétaire",
+        "formule1EN": "MBC vets and manages on behalf of the owner",
+        "formule2FR": "MBC sélectionne et contractualise directement avec les occupants",
+        "formule2EN": "MBC vets and signs agreements directly with occupants"
+      },
+      {
+        "criteriaFR": "Compte rendu",
+        "criteriaEN": "Reporting",
+        "formule1FR": "Relevé détaillé périodique des encaissements et dépenses",
+        "formule1EN": "Detailed periodic statement of inflows and expenses",
+        "formule2FR": "Relevé de reversement du loyer fixe convenu",
+        "formule2EN": "Straightforward statement confirming fixed payment remittance"
+      },
+      {
+        "criteriaFR": "Objectif principal",
+        "criteriaEN": "Primary Objective",
+        "formule1FR": "Percevoir le rendement réel du marché avec accompagnement",
+        "formule1EN": "Earn market yields with dedicated operational assistance",
+        "formule2FR": "Tranquillité d'esprit absolue et revenus prévisibles à 100 %",
+        "formule2EN": "Absolute peace of mind and completely predictable cash flow"
+      }
+    ],
+    "example": {
+      "fixedAmount": "150 000 FCFA",
+      "fixedAmountTextFR": "Loyer fixe convenu versé au propriétaire chaque mois",
+      "fixedAmountTextEN": "Fixed monthly income remitted to property owner",
+      "marketScenarioFR": "Exemple : bien loué 180 000 FCFA sur le marché. Le propriétaire reçoit ses 150 000 FCFA fixes chaque mois, même en cas de vacance temporaire ou de retard de l'occupant. La différence constitue la marge brute de MBC pour couvrir la gestion et les risques pris en charge.",
+      "marketScenarioEN": "Illustrative example: property subleased at 180,000 FCFA. The owner reliably receives 150,000 FCFA every month, even during tenant turnover or delay. The margin represents MBC's gross buffer covering operational oversight and assumed risks.",
+      "disclaimerFR": "Exemple purement illustratif, sans valeur d'engagement contractuel. Les conditions définitives (montant, durée, entretien, réparations, assurances, résiliation et exceptions) sont fixées individuellement après évaluation du bien.",
+      "disclaimerEN": "Illustrative example with no binding contractual obligation. Final terms (amount, duration, repairs, insurance, termination, exceptions) are defined individually upon physical inspection and property appraisal."
+    }
+  },
+  "btp": {
+    "titleFR": "BTP & Construction",
+    "titleEN": "Construction & Civil Works",
+    "signatureFR": "MBC BTP — Construisons vos projets avec méthode et confiance.",
+    "signatureEN": "MBC BTP — Building your projects with precision and confidence.",
+    "pitchFR": "De votre idée à la réalisation de votre projet.",
+    "pitchEN": "From your initial vision to turnkey execution.",
+    "servicesFR": [
+      "Études de faisabilité technique et diagnostics de sol",
+      "Élaboration des plans architecturaux, coupes, façades et rendus 3D",
+      "Établissement de devis quantitatifs et estimatifs précis et détaillés (DQE)",
+      "Construction de villas individuelles, maisons contemporaines et résidences familiales",
+      "Édification d'immeubles locatifs (R+1, R+2, R+3…) et bâtiments commerciaux",
+      "Rénovation complète, réhabilitation et surélévation de bâtiments existants",
+      "Coordination technique et suivi rigoureux de chantier avec ingénieurs qualifiés",
+      "Rapports photographiques et vidéos d'avancement pour les propriétaires de la diaspora"
+    ],
+    "servicesEN": [
+      "Technical site feasibility studies and soil diagnostics",
+      "Architectural blueprints, structural designs, elevations, and 3D renderings",
+      "Granular cost breakdowns and transparent bills of quantities (BOQ)",
+      "Construction of modern private villas and contemporary family homes",
+      "Erection of multi-story residential apartment buildings and commercial structures",
+      "Comprehensive building renovation, structural rehabilitation, and extensions",
+      "On-site quality supervision by certified civil engineers and technicians",
+      "Regular timestamped photo/video progress reporting for overseas owners"
+    ],
+    "legalNoticeFR": "Les études structurelles, calculs de béton armé et actes réglementés sont conduits par des ingénieurs et architectes inscrits aux ordres professionnels béninois.",
+    "legalNoticeEN": "Structural calculations, reinforced concrete designs, and regulated inspections are led by licensed engineers registered with professional Beninese orders."
+  },
+  "nettoyage": {
+    "titleFR": "Nettoyage & Entretien",
+    "titleEN": "Cleaning & Maintenance",
+    "signatureFR": "MBC Nettoyage — Nous prenons soin de vos espaces.",
+    "signatureEN": "MBC Cleaning — Taking meticulous care of your spaces.",
+    "pitchFR": "La propreté, le confort et le soin de vos espaces.",
+    "pitchEN": "Cleanliness, comfort, and meticulous care for your spaces.",
+    "servicesFR": [
+      "Nettoyage de fin de chantier (dépoussiérage, décapage de sols, grattage d'enduits, vitres)",
+      "Nettoyage approfondi avant emménagement ou après départ de locataire",
+      "Entretien régulier et ponctuel de résidences privées et villas",
+      "Nettoyage et entretien professionnel de bureaux, agences et sièges d'entreprises",
+      "Entretien des parties communes d'immeubles en copropriété",
+      "Traitement et lustrage de revêtements de sol (carrelages, marbres, pierres)",
+      "Lavage haute précision de baies vitrées et surfaces vitrées en hauteur",
+      "Désinfection et assainissement des locaux"
+    ],
+    "servicesEN": [
+      "Post-construction handover deep cleaning (grout removal, floor stripping, window detailing)",
+      "Comprehensive turnover cleaning before move-in or after tenant move-out",
+      "Routine and one-time deep cleaning for private luxury villas and residences",
+      "Commercial cleaning and daily maintenance for corporate headquarters and offices",
+      "Common area maintenance for condominium buildings and shared properties",
+      "Specialty floor care, stone crystallization, and tile buffing",
+      "High-precision exterior and interior window washing",
+      "Premises sanitization and hygiene disinfection treatments"
+    ]
+  },
+  "voyages": {
+    "titleFR": "Voyages & Tourisme",
+    "titleEN": "Travel & Tourism",
+    "signatureFR": "MBC Voyages & Tourisme — Votre voyage commence avec nous.",
+    "signatureEN": "MBC Travel & Tourism — Your journey begins with us.",
+    "pitchFR": "Voyagez sereinement, nous vous accompagnons.",
+    "pitchEN": "Travel with total peace of mind, we guide you every step.",
+    "servicesFR": [
+      "Émission et réservation de billets d'avion sur toutes les compagnies aériennes régulières",
+      "Réservation d'hôtels, résidences hôtelières et hébergements de standing au Bénin et à l'international",
+      "Organisation de séjours touristiques sur mesure (Ouidah, Ganvié, Pendjari, Abomey, Cotonou)",
+      "Voyages d'affaires pour cadres et délégations d'entreprises",
+      "Voyages de groupes, délégations familiales et voyages pour la diaspora",
+      "Accueil VIP et assistance aux formalités à l'aéroport international Cardinal Bernadin Gantin de Cotonou",
+      "Assistance conseils pour les formalités et démarches de voyage"
+    ],
+    "servicesEN": [
+      "Airline ticketing and seat reservations across all scheduled international airlines",
+      "Hotel, serviced apartment, and premium boutique bookings in Benin and worldwide",
+      "Custom travel itineraries across Benin highlights (Ouidah, Ganvié, Pendjari, Abomey)",
+      "Corporate business travel management for executive delegations and conferences",
+      "Group tours, family repatriation visits, and diaspora heritage travel packages",
+      "VIP meet & greet airport greeting at Cotonou Cardinal Bernardin Gantin Airport",
+      "Travel visa guidance and journey planning assistance"
+    ]
+  },
+  "vehicules": {
+    "titleFR": "Location de véhicules",
+    "titleEN": "Vehicle Rental",
+    "signatureFR": "MBC Location de véhicules — Votre mobilité, notre priorité.",
+    "signatureEN": "MBC Vehicle Rental — Your mobility, our priority.",
+    "pitchFR": "La mobilité adaptée à vos besoins.",
+    "pitchEN": "Mobility tailored to your lifestyle and demands.",
+    "servicesFR": [
+      "Location courte durée pour séjours ponctuels, vacances ou déplacements professionnels",
+      "Location moyenne et longue durée (LLD) pour expatriés, entreprises et institutions",
+      "Véhicules avec chauffeurs professionnels expérimentés, courtois et connaissant parfaitement le réseau routier",
+      "Option de mise à disposition en conduite autonome (sans chauffeur)",
+      "Transferts aéroport Cotonou – hôtel – domicile en toute ponctualité",
+      "Véhicules récents, climatisés, révisés et assurés tous risques",
+      "Catégories diversifiées : citadines confortables, berlines exécutives, SUV tout-terrain et minibus"
+    ],
+    "servicesEN": [
+      "Short-term vehicle rentals for holidays, family visits, or business trips",
+      "Long-term leasing (LLD) solutions for corporate executives and international organizations",
+      "Vehicles paired with experienced, polite professional chauffeurs with deep route knowledge",
+      "Self-drive rental availability subject to documentation verification",
+      "Prompt airport pickup and drop-off transfers to hotels or residences",
+      "Modern, air-conditioned, strictly serviced vehicles with comprehensive insurance",
+      "Diverse fleet: fuel-efficient city compacts, executive sedans, 4x4 SUVs, and executive passenger vans"
+    ],
+    "conditionNoticeFR": "La réservation est confirmée après vérification de la disponibilité du véhicule sélectionné et validation des conditions de location.",
+    "conditionNoticeEN": "Reservations are confirmed following fleet availability verification and validation of rental documentation."
+  },
+  "communication": {
+    "titleFR": "Communication & Digital",
+    "titleEN": "Communication & Digital",
+    "signatureFR": "MBC Communication & Digital — Votre image mérite le meilleur.",
+    "signatureEN": "MBC Communication & Digital — Your brand deserves the best.",
+    "pitchFR": "Donnez de la visibilité à vos idées et à votre entreprise.",
+    "pitchEN": "Give high visibility to your vision and enterprise.",
+    "servicesFR": [
+      "Conception et développement de sites web professionnels (vitrines, institutionnels, catalogues)",
+      "Création d'identités visuelles complètes : logos distinctifs, chartes graphiques, typographies",
+      "Conception de supports imprimés et digitaux : flyers, dépliants, kakémonos, cartes de visite de luxe",
+      "Gestion professionnelle et animation stratégique des réseaux sociaux (LinkedIn, Facebook, Instagram)",
+      "Élaboration de stratégies de communication et campagnes publicitaires digitales ciblées",
+      "Rédaction de contenus professionnels et valorisation de marque"
+    ],
+    "servicesEN": [
+      "Design and custom development of responsive corporate websites and digital showcases",
+      "Corporate brand identity development: distinctive logos, style guides, and color systems",
+      "Graphic design for print and digital assets: brochures, roll-up banners, luxury business cards",
+      "Professional social media management and community curation (LinkedIn, Facebook, Instagram)",
+      "Digital marketing strategy, ad campaigns, and brand reputation enhancement",
+      "Professional copywriting and strategic brand positioning"
+    ]
+  }
+}

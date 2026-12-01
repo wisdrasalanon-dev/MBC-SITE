@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "lang": "fr",
+    "siteName": "MBC IMMOBILIER & SERVICES SARL",
+    "tagline": "Une vision globale, six départements, un seul partenaire.",
+    "signature": "Votre partenaire de confiance !",
+    "internalMotto": "Vision • Stratégie • Contrôle • Développement",
+    "homeTitle": "MBC Immobilier & Services – Immobilier, construction et services au Bénin | Diaspora",
+    "homeDescription": "Entreprise multiservices de référence au Bénin. Immobilier clé en main, BTP, nettoyage professionnel, voyages, location de véhicules et communication digitale pour particuliers, entreprises et diaspora."
+  },
+  "nav": {
+    "home": "Accueil",
+    "immobilier": "Immobilier",
+    "realEstateMenu": {
+      "overview": "Aperçu de l'offre immobilière",
+      "buy": "Acheter un terrain ou bien",
+      "build": "Construire & concevoir",
+      "rentManage": "Louer & gérer son bien",
+      "rentalManagement": "Gestion locative & Loyer garanti",
+      "diaspora": "Offre spéciale Diaspora"
+    },
+    "services": "Nos départements",
+    "servicesMenu": {
+      "btp": "BTP & Construction",
+      "nettoyage": "Nettoyage & Entretien",
+      "voyages": "Voyages & Tourisme",
+      "vehicules": "Location de véhicules",
+      "communication": "Communication & Digital"
+    },
+    "about": "À propos",
+    "contact": "Contact",
+    "diaspora": "Diaspora",
+    "quoteCta": "Demander un devis",
+    "whatsappCta": "Parler sur WhatsApp",
+    "menuToggle": "Menu",
+    "closeMenu": "Fermer"
+  },
+  "hero": {
+    "badge": "IMMOBILIER & SERVICES · BÉNIN",
+    "titlePrefix": "Vos projets méritent un ",
+    "titleHighlight": "partenaire de confiance.",
+    "subtitle": "Immobilier, construction, nettoyage, voyages, location de véhicules et communication digitale : six départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.",
+    "btnQuote": "Demander un devis",
+    "btnWhatsapp": "Parler sur WhatsApp",
+    "reassurance": {
+      "singleContact": "Interlocuteur unique",
+      "transparentTracking": "Suivi transparent",
+      "remoteSupport": "Accompagnement à distance pour la diaspora"
+    }
+  },
+  "projectFinder": {
+    "title": "Vous avez un projet ?",
+    "subtitle": "Présentez-nous votre besoin, nous vous orientons immédiatement vers le département dédié.",
+    "options": {
+      "buy": "Acheter un terrain ou bien",
+      "build": "Construire un bâtiment",
+      "rent": "Louer ou faire gérer mon bien",
+      "clean": "Nettoyage & entretien",
+      "travel": "Voyage & billetterie",
+      "car": "Véhicule avec/sans chauffeur",
+      "digital": "Site web & communication"
+    }
+  },
+  "departmentsSection": {
+    "tag": "EXPERTISE PLURIDISCIPLINAIRE",
+    "title": "Nos six départements d'expertise",
+    "subtitle": "Une offre globale structurée pour répondre avec rigueur à l'ensemble de vos besoins professionnels et patrimoniaux.",
+    "cardLink": "Découvrir le département"
+  },
+  "journeyAtoZ": {
+    "tag": "LE PARCOURS CLÉ EN MAIN",
+    "title": "De A à Z : votre patrimoine entre de bonnes mains",
+    "subtitle": "Un cycle complet et sécurisé pour concrétiser, valoriser et rentabiliser votre investissement immobilier au Bénin.",
+    "steps": [
+      { "name": "ACHETER", "desc": "Identification de parcelles vérifiées et sécurisation notariale" },
+      { "name": "SÉCURISER", "desc": "Contrôle cadastral minutieux et obtention des titres officiels" },
+      { "name": "CONSTRUIRE", "desc": "Plans d'architecte, devis fermes et suivi rigoureux de chantier" },
+      { "name": "AMÉNAGER", "desc": "Nettoyage fin de chantier, finitions et agencement intérieur" },
+      { "name": "LOUER", "desc": "Commercialisation ciblée, sélection rigoureuse des locataires et baux" },
+      { "name": "GÉRER", "desc": "Encaissement des loyers, gestion technique et rapports périodiques" },
+      { "name": "RENTABILISER", "desc": "Optimisation des revenus et valorisation continue de votre bien" }
+    ]
+  },
+  "fixedRentHighlight": {
+    "badge": "INNOVATION MBC · IDÉAL DIASPORA",
+    "title": "Formule Loyer Fixe Garanti",
+    "punchline": "Vous connaissez votre revenu. Nous prenons en charge le risque locatif convenu.",
+    "explanation": "Finies les incertitudes de vacances locatives et de retards de paiement. MBC évalue votre logement, convient d'un montant mensuel fixe contractuel et vous verse votre revenu chaque mois avec ponctualité.",
+    "exampleCard": {
+      "title": "Exemple illustratif concret",
+      "amount": "150 000 FCFA",
+      "period": "/ mois",
+      "legend": "Revenu fixe convenu versé au propriétaire",
+      "scenario": "Même si le logement traverse une période de vacance temporaire ou un retard d'impayé locataire, votre paiement convenu est maintenu (selon contrat).",
+      "disclaimer": "Sous réserve d'évaluation préalable du bien et des conditions spécifiques prévues au contrat individuel."
+    },
+    "btnEstimate": "Faire évaluer mon bien",
+    "btnCompare": "Comparer les 2 formules"
+  },
+  "diasporaSection": {
+    "tag": "VOUS VIVEZ À L'ÉTRANGER ?",
+    "title": "Votre patrimoine au Bénin, géré avec la plus grande rigueur",
+    "subtitle": "Vous vivez aux États-Unis, au Canada, en France, en Belgique, en Allemagne ou ailleurs ? Vos projets méritent une présence solide et transparente sur le terrain.",
+    "points": [
+      "Acheter un terrain certifié et titré sans avoir à vous déplacer",
+      "Suivre l'avancement de votre chantier en photos et vidéos haute définition",
+      "Mettre votre bien en location et confier l'intendance à des spécialistes",
+      "Recevoir vos revenus locatifs sur votre compte en toute sérénité"
+    ],
+    "quote": "« Vous vivez à l'étranger. Votre patrimoine est au Bénin. MBC vous accompagne sur place. »",
+    "btnDiscover": "Découvrir l'offre Diaspora",
+    "btnScheduleCall": "Échanger sur WhatsApp"
+  },
+  "whyChoose": {
+    "tag": "ENGAGEMENT & EXCELLENCE",
+    "title": "Pourquoi choisir MBC IMMOBILIER & SERVICES ?",
+    "subtitle": "Une structure rigoureuse conçue pour vous apporter sérénité, sécurité juridique et gain de temps.",
+    "pillars": [
+      {
+        "title": "Un interlocuteur unique",
+        "desc": "Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des six départements."
+      },
+      {
+        "title": "Une offre complète et intégrée",
+        "desc": "Du terrain nu jusqu'à la gestion locative, en passant par le nettoyage, vos voyages et vos véhicules d'entreprise."
+      },
+      {
+        "title": "Deux formules de gestion locative",
+        "desc": "La formule Classique pour garder la maîtrise, ou la formule Loyer Fixe Garanti pour une tranquillité d'esprit absolue."
+      },
+      {
+        "title": "Une approche dédiée à la diaspora",
+        "desc": "Des processus pensés spécifiquement pour la diaspora béninoise : visioconférences, flexibilité horaire, transparence totale."
+      },
+      {
+        "title": "La transparence absolue",
+        "desc": "Contrats écrits, factures et justificatifs vérifiables, devis fermes et comptes rendus périodiques détaillés."
+      },
+      {
+        "title": "Une vision patrimoniale durable",
+        "desc": "Nous ne vendons pas des opérations ponctuelles : nous construisons et protégeons votre valeur sur le long terme."
+      }
+    ]
+  },
+  "howItWorks": {
+    "tag": "PROCESSUS SIMPLE & TRANSPARENT",
+    "title": "Comment démarrer votre projet ?",
+    "subtitle": "Quatre étapes claires pour passer de votre vision à la concrétisation en toute sérénité.",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Vous exposez votre besoin",
+        "desc": "Remplissez le formulaire en ligne ou contactez-nous directement sur WhatsApp en quelques clics."
+      },
+      {
+        "num": "02",
+        "title": "Nous étudions votre projet",
+        "desc": "Nos experts analysent vos attentes, la faisabilité technique, le budget et le cadre juridique."
+      },
+      {
+        "num": "03",
+        "title": "Proposition claire et contrat",
+        "desc": "Vous recevez un devis détaillé, sans frais cachés, et un cadre contractuel transparent."
+      },
+      {
+        "num": "04",
+        "title": "Réalisation & suivi à distance",
+        "desc": "MBC prend en main l'exécution sur le terrain et vous informe en temps réel à chaque étape."
+      }
+    ]
+  },
+  "realisations": {
+    "tag": "RÉFÉRENCES SUR LE TERRAIN",
+    "title": "Nos réalisations",
+    "subtitle": "Découvrez nos récents projets immobiliers et chantiers menés au Bénin.",
+    "emptyMessage": "Aucune réalisation publique pour le moment."
+  },
+  "ctaFinal": {
+    "title": "Votre projet mérite un accompagnement à la hauteur de vos ambitions.",
+    "subtitle": "Prenez contact avec les conseillers de MBC IMMOBILIER & SERVICES SARL dès aujourd'hui.",
+    "btnQuote": "Demander mon devis",
+    "btnWhatsapp": "Échanger sur WhatsApp"
+  },
+  "forms": {
+    "common": {
+      "fullName": "Nom complet",
+      "fullNamePlaceholder": "Ex. Koffi Mensah",
+      "phone": "Téléphone / WhatsApp",
+      "phonePlaceholder": "Ex. +229 97 58 20 37 ou +33 6...",
+      "country": "Pays de résidence",
+      "countryPlaceholder": "Ex. Bénin, France, USA, Canada...",
+      "email": "Adresse e-mail (facultatif)",
+      "emailPlaceholder": "Ex. contact@domaine.com",
+      "message": "Détails ou précisions sur votre besoin",
+      "messagePlaceholder": "Décrivez votre projet, vos attentes ou vos contraintes particulières...",
+      "consent": "J'accepte d'être recontacté(e) par MBC IMMOBILIER & SERVICES pour le traitement de ma demande.",
+      "btnWhatsapp": "Envoyer sur WhatsApp",
+      "btnEmail": "Envoyer par e-mail",
+      "requiredIndicator": "*",
+      "submitting": "Préparation de l'envoi...",
+      "successTitle": "Merci ! Votre demande est prête à être envoyée.",
+      "successMessage": "Un conseiller MBC vous répond rapidement sur WhatsApp ou par e-mail.",
+      "errorRequired": "Veuillez remplir les champs obligatoires et accepter les conditions de contact."
+    },
+    "immobilier": {
+      "title": "Formulaire de projet immobilier",
+      "projectType": "Nature de votre projet",
+      "types": [
+        "Acheter une parcelle / terrain",
+        "Acheter une maison / villa",
+        "Louer un logement ou bureau",
+        "Vendre mon bien immobilier",
+        "Confier la gestion de mon bien",
+        "Demander une estimation de valeur",
+        "Investissement locatif complet"
+      ],
+      "cityZone": "Ville ou quartier souhaité au Bénin",
+      "cityZonePlaceholder": "Ex. Cotonou (Haie Vive, Cadjèhoun, Akpakpa), Calavi, Ouidah...",
+      "budget": "Budget estimatif indicatif",
+      "budgetPlaceholder": "Ex. 15 à 30 millions FCFA, ou budget mensuel...",
+      "formula": "Formule envisagée (si gestion locative)",
+      "formulas": [
+        "Formule 1 : MBC Gestion Classique",
+        "Formule 2 : MBC Loyer Fixe Garanti",
+        "Je souhaite être conseillé(e)"
+      ]
+    },
+    "gestionLocative": {
+      "title": "Faire évaluer mon bien pour la gestion locative",
+      "propertyType": "Type de bien immobilier",
+      "propertyTypes": ["Villa individuelle", "Immeuble de rapport (plusieurs lots)", "Appartement individuel", "Logement meublé de standing", "Bureaux / Locaux commerciaux"],
+      "neighborhood": "Quartier et ville de localisation",
+      "neighborhoodPlaceholder": "Ex. Cotonou Fidjrossè, Haie Vive, Cocotomey...",
+      "roomsCount": "Nombre de pièces / logements",
+      "roomsPlaceholder": "Ex. Villa 5 pièces, ou Immeuble de 6 appartements...",
+      "condition": "État général du bien",
+      "conditions": ["Neuf / Récemment achevé", "Très bon état général", "Bon état d'usage", "À rénover / rafraîchir"],
+      "currentRent": "Loyer mensuel actuel ou souhaité",
+      "currentRentPlaceholder": "Ex. 200 000 FCFA / mois",
+      "formulaChoice": "Formule de gestion souhaitée",
+      "formulaOptions": ["MBC Loyer Fixe Garanti (priorité sérénité)", "MBC Gestion Classique (maîtrise du rendement)", "À étudier ensemble"]
+    },
+    "btp": {
+      "title": "Présenter mon projet de construction",
+      "workType": "Type de travaux ou construction",
+      "workTypes": ["Construction de villa ou résidence", "Construction d'immeuble R+N", "Rénovation de bâtiment existant", "Étude technique et plans d'architecte", "Suivi et contrôle de chantier à distance"],
+      "location": "Localisation du chantier (ville / quartier)",
+      "locationPlaceholder": "Ex. Abomey-Calavi, Cotonou, Ouidah...",
+      "surface": "Superficie de la parcelle / surface au sol",
+      "surfacePlaceholder": "Ex. 400 m², 600 m²...",
+      "budget": "Budget prévisionnel global",
+      "budgetPlaceholder": "Ex. 35 millions FCFA...",
+      "timeline": "Délai souhaité de démarrage",
+      "timelinePlaceholder": "Ex. Dès que possible, dans 3 mois, dans 6 mois..."
+    },
+    "nettoyage": {
+      "title": "Demander mon devis nettoyage & entretien",
+      "spaceType": "Type de local à entretenir",
+      "spaceTypes": ["Maison ou villa privée", "Bureaux ou locaux professionnels", "Nettoyage fin de chantier / après travaux", "Appartement avant ou après location", "Immeuble ou parties communes copropriété"],
+      "surface": "Superficie approximative (m²)",
+      "surfacePlaceholder": "Ex. 150 m², 300 m²...",
+      "frequency": "Fréquence souhaitée",
+      "frequencies": ["Intervention ponctuelle unique", "Hebdomadaire (1 à plusieurs fois par semaine)", "Mensuel régulier", "Contrat annuel d'entretien"],
+      "preferredDate": "Date souhaitée pour l'intervention",
+      "preferredDatePlaceholder": "Ex. La semaine prochaine, le 15 du mois..."
+    },
+    "voyages": {
+      "title": "Envoyer ma demande de voyage & billetterie",
+      "origin": "Ville de départ",
+      "originPlaceholder": "Ex. Cotonou (COO), Paris (CDG), Montréal, New York...",
+      "destination": "Ville de destination",
+      "destinationPlaceholder": "Ex. Paris, Cotonou, Toronto, Dubaï, Bruxelles...",
+      "dates": "Dates souhaitées (aller / retour)",
+      "datesPlaceholder": "Ex. Du 15 juillet au 10 août 2026...",
+      "travelers": "Nombre de passagers (adultes, enfants)",
+      "travelersPlaceholder": "Ex. 2 adultes et 1 enfant...",
+      "cabin": "Classe de voyage",
+      "cabins": ["Économique", "Premium Économie", "Affaires / Business"],
+      "hotelNeed": "Réservation d'hôtel ou hébergement ?",
+      "hotelOptions": ["Oui, je souhaite une réservation d'hôtel", "Non, billet uniquement"]
+    },
+    "vehicules": {
+      "title": "Envoyer ma demande de réservation de véhicule",
+      "category": "Catégorie de véhicule",
+      "categories": ["Berline confortable de direction", "SUV 4x4 haut de gamme", "Citadine économique", "Minibus pour groupe ou délégation"],
+      "chauffeur": "Formule avec ou sans chauffeur",
+      "chauffeurOptions": ["Avec chauffeur professionnel MBC", "Sans chauffeur (conduite autonome)"],
+      "duration": "Période et durée de location",
+      "durationPlaceholder": "Ex. Du 5 au 15 décembre (10 jours)...",
+      "pickupCity": "Lieu de prise en charge",
+      "pickupCityPlaceholder": "Ex. Aéroport de Cotonou, Hôtel, Domicile..."
+    },
+    "communication": {
+      "title": "Présenter mon projet digital & communication",
+      "business": "Entreprise ou activité",
+      "businessPlaceholder": "Ex. Cabinet, PME, Marque de mode, Restaurant...",
+      "service": "Prestation principale recherchée",
+      "services": [
+        "Création de site web vitrine ou institutionnel",
+        "Création de logo et charte graphique complète",
+        "Conception de supports imprimés (flyers, plaquettes)",
+        "Gestion et animation des réseaux sociaux",
+        "Stratégie de communication & publicité digitale",
+        "Pack complet de lancement de marque"
+      ],
+      "timeline": "Délai souhaité",
+      "timelinePlaceholder": "Ex. 3 à 4 semaines, urgent...",
+      "budget": "Budget indicatif envisagé",
+      "budgetPlaceholder": "Ex. 500 000 FCFA à 1 500 000 FCFA..."
+    },
+    "diaspora": {
+      "title": "Demande personnalisée Diaspora",
+      "country": "Votre pays de résidence actuel",
+      "countryPlaceholder": "Ex. France, Canada, USA, Belgique, Allemagne...",
+      "projectNature": "Projet à réaliser au Bénin",
+      "projectOptions": [
+        "Acheter un terrain titré et sécurisé",
+        "Construire une maison ou un immeuble à distance",
+        "Confier la gestion locative d'un bien existant (Loyer fixe garanti)",
+        "Réserver un véhicule et séjour pour mes prochaines vacances au pays",
+        "Créer une entreprise ou un site web au Bénin"
+      ],
+      "horizon": "Échéance envisagée",
+      "horizonPlaceholder": "Ex. Immédiat, dans les 3 prochains mois, courant 2026..."
+    }
+  },
+  "footer": {
+    "about": "MBC IMMOBILIER & SERVICES SARL (Mahalakshmi Business Center) est une entreprise multiservices de référence basée à Cotonou, accompagnant particuliers, entreprises, investisseurs et membres de la diaspora.",
+    "motto": "Vision • Stratégie • Contrôle • Développement",
+    "quickLinks": "Navigation rapide",
+    "departments": "Nos six départements",
+    "contact": "Contact & Siège",
+    "phone": "Téléphones",
+    "email": "E-mail",
+    "legalNotice": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "rights": "Tous droits réservés.",
+    "designedFor": "Conçu avec rigueur pour le Bénin et sa diaspora mondiale."
+  },
+  "whatsappTemplates": {
+    "immobilier": "Bonjour MBC, nouvelle demande — IMMOBILIER\n• Besoin : {besoin}\n• Type de bien : {type}\n• Ville / quartier : {ville}\n• Budget : {budget}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "gestionLocative": "Bonjour MBC, nouvelle demande — GESTION LOCATIVE\n• Type de bien : {type}\n• Quartier : {ville}\n• Pièces : {pieces}\n• Loyer actuel : {loyer}\n• Formule souhaitée : {formule}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "btp": "Bonjour MBC, nouvelle demande — BTP & CONSTRUCTION\n• Type de projet : {type}\n• Localisation : {ville}\n• Superficie : {surface}\n• Budget : {budget}\n• Délai : {delai}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "nettoyage": "Bonjour MBC, nouvelle demande — NETTOYAGE & ENTRETIEN\n• Type de local : {type}\n• Superficie : {surface}\n• Fréquence : {frequence}\n• Date souhaitée : {date}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "voyages": "Bonjour MBC, nouvelle demande — VOYAGES & TOURISME\n• Départ : {depart}\n• Destination : {destination}\n• Dates : {dates}\n• Voyageurs : {voyageurs}\n• Classe : {classe}\n• Hôtel souhaité : {hotel}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "vehicules": "Bonjour MBC, nouvelle demande — LOCATION DE VÉHICULES\n• Catégorie : {categorie}\n• Chauffeur : {chauffeur}\n• Durée / Dates : {dates}\n• Prise en charge : {ville}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "communication": "Bonjour MBC, nouvelle demande — COMMUNICATION & DIGITAL\n• Entreprise : {entreprise}\n• Prestation : {prestation}\n• Délai : {delai}\n• Budget : {budget}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "diaspora": "Bonjour MBC, nouvelle demande — ESPACE DIASPORA\n• Pays de résidence : {pays}\n• Nature du projet : {projet}\n• Échéance : {delai}\n• Nom : {nom}\n• Tél : {tel}\n• Message : {message}"
+  }
+}

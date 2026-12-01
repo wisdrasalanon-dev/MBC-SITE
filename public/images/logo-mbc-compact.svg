@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2D27A" />
+      <stop offset="100%" stop-color="#D4A72C" />
+    </linearGradient>
+    <linearGradient id="cBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1452D6" />
+      <stop offset="100%" stop-color="#0B3FA8" />
+    </linearGradient>
+    <linearGradient id="cRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA2E3A" />
+      <stop offset="100%" stop-color="#B8141F" />
+    </linearGradient>
+  </defs>
+  <!-- Monogram -->
+  <g transform="translate(0, 2)">
+    <path d="M 6 30 L 28 8 L 50 30" fill="none" stroke="url(#cGold)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="3" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cBlue)">M</text>
+    <text x="26" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cRed)">B</text>
+    <text x="47" y="55" font-family="'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="30" fill="url(#cGold)">C</text>
+  </g>
+  <line x1="78" y1="12" x2="78" y2="58" stroke="url(#cGold)" stroke-width="1.8" opacity="0.7"/>
+  <!-- Label -->
+  <g transform="translate(88, 12)">
+    <text x="0" y="16" font-family="'Montserrat', sans-serif" font-weight="900" font-size="13" fill="#0A1F4D" letter-spacing="0.5">IMMOBILIER <tspan fill="#D4A72C">&amp;</tspan> SERVICES</text>
+    <text x="0" y="32" font-family="'Montserrat', sans-serif" font-weight="700" font-size="8" fill="#5A657D" letter-spacing="1.5">MAHALAKSHMI BUSINESS CENTER</text>
+    <text x="0" y="46" font-family="'Brush Script MT', cursive, sans-serif" font-size="13" fill="#D4A72C" font-style="italic">Votre partenaire de confiance !</text>
+  </g>
+</svg>
