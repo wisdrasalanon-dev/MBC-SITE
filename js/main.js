@@ -320,7 +320,7 @@
   }
 
   function openDepartmentWhatsApp(deptCode) {
-    const phone = window.SITE_CONFIG?.contacts?.primaryPhone?.raw || '22997582037';
+    const phone = window.SITE_CONFIG?.contacts?.primaryPhone?.raw || '2290197582037';
     let message = '';
 
     if (currentLang === 'en') {
@@ -491,7 +491,7 @@
     // Cleanup empty placeholder tokens
     msg = msg.replace(/\{[a-z0-9_]+\}/gi, currentLang === 'en' ? 'Not specified' : 'Non spécifié');
 
-    const primaryWa = window.SITE_CONFIG?.contacts?.primaryPhone?.raw || '22997582037';
+    const primaryWa = window.SITE_CONFIG?.contacts?.primaryPhone?.raw || '2290197582037';
     const emailTo = window.SITE_CONFIG?.contacts?.email || 'mahalakshmibusinesscenter@gmail.com';
 
     if (channel === 'whatsapp') {
@@ -580,7 +580,7 @@
         // Only show confirmed city and country
         el.textContent = `${cfg.contacts.address.city}, ${cfg.contacts.address.country}`;
       } else {
-        el.textContent = `${cfg.contacts.address.street || ''} ${cfg.contacts.address.landmark || ''}, ${cfg.contacts.address.city}, ${cfg.contacts.address.country}`.trim();
+        el.textContent = [cfg.contacts.address.street, cfg.contacts.address.landmark, cfg.contacts.address.city, cfg.contacts.address.country].filter(Boolean).join(', ');
       }
     });
 

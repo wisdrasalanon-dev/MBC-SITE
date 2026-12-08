@@ -62,37 +62,5 @@
     "cardImage": "/public/images/dept-voyages.webp",
     "shortDescFR": "Réservation de billets d'avion vers toutes destinations, sélection d'hôtels, circuits touristiques au Bénin et accueil à l'aéroport de Cotonou.",
     "shortDescEN": "Airline ticketing to all worldwide destinations, curated hotel reservations, Benin discovery tours, and VIP Cotonou airport meet & greet."
-  },
-  {
-    "id": "vehicules",
-    "number": "05",
-    "slug": "/location-vehicules",
-    "nameFR": "Location de véhicules",
-    "nameEN": "Vehicle Rental",
-    "taglineFR": "Courte ou longue durée, avec ou sans chauffeur",
-    "taglineEN": "Short or long term, with or without chauffeur",
-    "accentColor": "#3A3F4B",
-    "accentBg": "#F8FAFC",
-    "icon": "car",
-    "heroImage": "/public/images/dept-vehicules.webp",
-    "cardImage": "/public/images/dept-vehicules.webp",
-    "shortDescFR": "Flotte de véhicules modernes (citadines, berlines de direction, SUV), mise à disposition avec chauffeur professionnel ou conduite autonome.",
-    "shortDescEN": "Modern fleet of executive sedans, premium SUVs, and city cars, available with vetted professional chauffeurs or self-drive options."
-  },
-  {
-    "id": "communication",
-    "number": "06",
-    "slug": "/communication-digital",
-    "nameFR": "Communication & Digital",
-    "nameEN": "Communication & Digital",
-    "taglineFR": "Sites web, logos, publicité, réseaux sociaux",
-    "taglineEN": "Websites, branding, advertising, social media",
-    "accentColor": "#6B3FD4",
-    "accentBg": "#FAF5FF",
-    "icon": "monitor",
-    "heroImage": "/public/images/dept-communication.webp",
-    "cardImage": "/public/images/dept-communication.webp",
-    "shortDescFR": "Création de sites web modernes, identités visuelles d'entreprise, conception graphique percutante et gestion stratégique des réseaux sociaux.",
-    "shortDescEN": "Modern responsive web development, corporate branding and visual identities, impact-driven graphic design, and social media management."
   }
 ]

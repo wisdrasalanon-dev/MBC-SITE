@@ -2,11 +2,11 @@
   "meta": {
     "lang": "fr",
     "siteName": "MBC IMMOBILIER & SERVICES SARL",
-    "tagline": "Une vision globale, six départements, un seul partenaire.",
+    "tagline": "Une vision globale, quatre départements, un seul partenaire.",
     "signature": "Votre partenaire de confiance !",
     "internalMotto": "Vision • Stratégie • Contrôle • Développement",
     "homeTitle": "MBC Immobilier & Services – Immobilier, construction et services au Bénin | Diaspora",
-    "homeDescription": "Entreprise multiservices de référence au Bénin. Immobilier clé en main, BTP, nettoyage professionnel, voyages, location de véhicules et communication digitale pour particuliers, entreprises et diaspora."
+    "homeDescription": "Entreprise multiservices de référence au Bénin. Immobilier clé en main, BTP, nettoyage professionnel et voyages pour particuliers, entreprises et diaspora."
   },
   "nav": {
     "home": "Accueil",
@@ -19,7 +19,7 @@
       "rentalManagement": "Gestion locative & Loyer garanti",
       "diaspora": "Offre spéciale Diaspora"
     },
-    "services": "Nos départements",
+    "services": "Autres départements",
     "servicesMenu": {
       "btp": "BTP & Construction",
       "nettoyage": "Nettoyage & Entretien",
@@ -39,7 +39,7 @@
     "badge": "IMMOBILIER & SERVICES · BÉNIN",
     "titlePrefix": "Vos projets méritent un ",
     "titleHighlight": "partenaire de confiance.",
-    "subtitle": "Immobilier, construction, nettoyage, voyages, location de véhicules et communication digitale : six départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.",
+    "subtitle": "Immobilier, construction, nettoyage et voyages : quatre départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.",
     "btnQuote": "Demander un devis",
     "btnWhatsapp": "Parler sur WhatsApp",
     "reassurance": {
@@ -63,12 +63,12 @@
   },
   "departmentsSection": {
     "tag": "EXPERTISE PLURIDISCIPLINAIRE",
-    "title": "Nos six départements d'expertise",
+    "title": "Nos quatre départements d'expertise",
     "subtitle": "Une offre globale structurée pour répondre avec rigueur à l'ensemble de vos besoins professionnels et patrimoniaux.",
     "cardLink": "Découvrir le département"
   },
   "journeyAtoZ": {
-    "tag": "LE PARCOURS CLÉ EN MAIN",
+    "tag": "PARCOURS CLÉ EN MAIN",
     "title": "De A à Z : votre patrimoine entre de bonnes mains",
     "subtitle": "Un cycle complet et sécurisé pour concrétiser, valoriser et rentabiliser votre investissement immobilier au Bénin.",
     "steps": [
@@ -118,11 +118,11 @@
     "pillars": [
       {
         "title": "Un interlocuteur unique",
-        "desc": "Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des six départements."
+        "desc": "Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des quatre départements."
       },
       {
         "title": "Une offre complète et intégrée",
-        "desc": "Du terrain nu jusqu'à la gestion locative, en passant par le nettoyage, vos voyages et vos véhicules d'entreprise."
+        "desc": "Du terrain nu jusqu'à la gestion locative, en passant par le nettoyage et vos voyages."
       },
       {
         "title": "Deux formules de gestion locative",
@@ -328,7 +328,7 @@
     "about": "MBC IMMOBILIER & SERVICES SARL (Mahalakshmi Business Center) est une entreprise multiservices de référence basée à Cotonou, accompagnant particuliers, entreprises, investisseurs et membres de la diaspora.",
     "motto": "Vision • Stratégie • Contrôle • Développement",
     "quickLinks": "Navigation rapide",
-    "departments": "Nos six départements",
+    "departments": "Nos quatre départements",
     "contact": "Contact & Siège",
     "phone": "Téléphones",
     "email": "E-mail",

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>MBC Immobilier & Services – Immobilier, construction et services au Bénin | Diaspora</title>
-  <meta name="description" content="Entreprise multiservices de référence au Bénin. Immobilier clé en main, BTP, nettoyage professionnel, voyages, location de véhicules et communication digitale pour particuliers, entreprises et diaspora.">
+  <meta name="description" content="Entreprise multiservices de référence au Bénin. Immobilier clé en main, BTP, nettoyage professionnel et voyages pour particuliers, entreprises et diaspora.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://mbc-immobilier-services.bj/">
   <link rel="alternate" hreflang="fr" href="https://mbc-immobilier-services.bj/">
@@ -16,7 +16,7 @@
   <meta property="og:site_name" content="MBC IMMOBILIER & SERVICES SARL">
   <meta property="og:url" content="https://mbc-immobilier-services.bj/">
   <meta property="og:title" content="MBC Immobilier & Services – Votre partenaire de confiance au Bénin">
-  <meta property="og:description" content="Une vision globale, six départements, un seul partenaire. Immobilier, BTP, nettoyage, voyages, location de véhicules et digital pour le Bénin et sa diaspora.">
+  <meta property="og:description" content="Une vision globale, quatre départements, un seul partenaire. Immobilier, BTP, nettoyage et voyages pour le Bénin et sa diaspora.">
   <meta property="og:image" content="https://mbc-immobilier-services.bj/public/images/hero-villa-benin.webp">
   <meta property="og:locale" content="fr_BJ">
   <meta property="og:locale:alternate" content="en_US">
@@ -24,7 +24,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MBC IMMOBILIER & SERVICES SARL">
-  <meta name="twitter:description" content="Une vision globale, six départements, un seul partenaire au Bénin et pour la diaspora.">
+  <meta name="twitter:description" content="Une vision globale, quatre départements, un seul partenaire au Bénin et pour la diaspora.">
   <meta name="twitter:image" content="https://mbc-immobilier-services.bj/public/images/hero-villa-benin.webp">
 
   <!-- Favicon & Touch Icons -->
@@ -32,7 +32,7 @@
   <link rel="apple-touch-icon" href="public/images/logo-mbc-compact.png">
 
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="css/style.css?v=20261201">
+  <link rel="stylesheet" href="css/style.css?v=20261201j">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -46,10 +46,10 @@
         "alternateName": "Mahalakshmi Business Center",
         "url": "https://mbc-immobilier-services.bj/",
         "logo": "https://mbc-immobilier-services.bj/public/images/logo-mbc.png",
-        "description": "Entreprise multiservices basée à Cotonou au Bénin : Immobilier, BTP, Nettoyage, Voyages, Véhicules et Digital.",
+        "description": "Entreprise multiservices basée à Cotonou au Bénin : Immobilier, BTP, Nettoyage et Voyages.",
         "slogan": "Votre partenaire de confiance !",
         "email": "mahalakshmibusinesscenter@gmail.com",
-        "telephone": "+22997582037",
+        "telephone": "+2290197582037",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Cotonou",
@@ -62,7 +62,7 @@
         "name": "MBC Immobilier",
         "parentOrganization": { "@id": "https://mbc-immobilier-services.bj/#organization" },
         "url": "https://mbc-immobilier-services.bj/immobilier/",
-        "telephone": "+22997582037",
+        "telephone": "+2290197582037",
         "priceRange": "$$"
       },
       {
@@ -83,7 +83,8 @@
   <header class="site-header" role="banner">
     <div class="container nav-container">
       <a href="index.html" class="header-logo-link" aria-label="MBC Immobilier & Services - Accueil">
-        <img src="public/images/logo-mbc-light.png" alt="MBC IMMOBILIER & SERVICES SARL" class="header-logo-img">
+        <img src="public/images/logo-mbc.png" alt="MBC IMMOBILIER & SERVICES SARL" class="header-logo-img">
+        <span class="header-brand"><span class="header-brand-name">MBC IMMOBILIER</span><span class="header-brand-sub">&amp; SERVICES SARL</span></span>
       </a>
 
       <!-- Desktop Nav -->
@@ -105,6 +106,10 @@
               <span class="dropdown-dot"></span>
               <span data-i18n="nav.realEstateMenu.buy">Acheter & Sécuriser</span>
             </a>
+            <a href="biens-disponibles/index.html" class="dropdown-link">
+              <span class="dropdown-dot" style="background-color: #22C55E;"></span>
+              <strong style="color:#FFFFFF;" data-en="Available properties">Biens disponibles</strong>
+            </a>
             <a href="immobilier/gestion-locative/index.html" class="dropdown-link">
               <span class="dropdown-dot" style="background-color: var(--color-gold);"></span>
               <strong style="color: var(--color-gold-light);" data-i18n="nav.realEstateMenu.rentalManagement">Gestion Locative & Loyer Garanti</strong>
@@ -119,7 +124,7 @@
         <!-- Dropdown Services -->
         <div class="nav-item">
           <a href="#departements" class="nav-link" aria-haspopup="true">
-            <span data-i18n="nav.services">Nos départements</span>
+            <span data-i18n="nav.services">Autres départements</span>
             <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </a>
           <div class="dropdown-menu">
@@ -135,19 +140,10 @@
               <span class="dropdown-dot" style="background-color: var(--accent-voyages);"></span>
               <span data-i18n="nav.servicesMenu.voyages">Voyages & Tourisme</span>
             </a>
-            <a href="location-vehicules/index.html" class="dropdown-link">
-              <span class="dropdown-dot" style="background-color: var(--accent-vehicules);"></span>
-              <span data-i18n="nav.servicesMenu.vehicules">Location de véhicules</span>
-            </a>
-            <a href="communication-digital/index.html" class="dropdown-link">
-              <span class="dropdown-dot" style="background-color: var(--accent-communication);"></span>
-              <span data-i18n="nav.servicesMenu.communication">Communication & Digital</span>
-            </a>
           </div>
         </div>
 
-        <a href="diaspora/index.html" class="nav-link" data-i18n="nav.diaspora">Diaspora</a>
-        <a href="diaspora-foret-benin/index.html" class="nav-link"><span data-en="Benin Forest (DFB)">Forêt Bénin (DFB)</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a>
+        <a href="diaspora-foret-benin/index.html" class="nav-link"><span data-en="Diaspora Forêt Bénin">Diaspora Forêt Bénin</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a>
         <a href="a-propos/index.html" class="nav-link" data-i18n="nav.about">À propos</a>
         <a href="contact/index.html" class="nav-link" data-i18n="nav.contact">Contact</a>
       </nav>
@@ -176,7 +172,7 @@
   <!-- Mobile Fullscreen Drawer Navigation -->
   <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Menu mobile">
     <div style="margin-bottom: 24px;">
-      <img src="public/images/logo-mbc-light.png" alt="MBC Logo" style="height: 44px;">
+      <img src="public/images/logo-mbc.png" alt="MBC Logo" class="drawer-logo">
     </div>
     <ul class="mobile-nav-list">
       <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link active" data-i18n="nav.home">Accueil</a></li>
@@ -184,33 +180,30 @@
         <a href="immobilier/index.html" class="mobile-nav-link" data-i18n="nav.immobilier">Immobilier ▾</a>
         <ul class="mobile-sub-menu">
           <li><a href="immobilier/index.html" class="mobile-sub-link" data-i18n="nav.realEstateMenu.overview">Aperçu de l'offre</a></li>
+          <li><a href="biens-disponibles/index.html" class="mobile-sub-link" data-en="Available properties">Biens disponibles</a></li>
           <li><a href="immobilier/gestion-locative/index.html" class="mobile-sub-link" style="color: var(--color-gold-light);" data-i18n="nav.realEstateMenu.rentalManagement">Gestion Locative & Loyer Garanti</a></li>
           <li><a href="diaspora/index.html" class="mobile-sub-link" data-i18n="nav.realEstateMenu.diaspora">Offre Diaspora</a></li>
         </ul>
       </li>
       <li class="mobile-nav-item">
-        <span class="mobile-nav-link" style="color: var(--color-gold-light);" data-i18n="nav.services">Nos 6 départements</span>
+        <span class="mobile-nav-link" style="color: var(--color-gold-light);" data-i18n="nav.services">Autres départements</span>
         <ul class="mobile-sub-menu">
-          <li><a href="immobilier/index.html" class="mobile-sub-link" data-en="01. Real Estate">01. Immobilier</a></li>
           <li><a href="btp-construction/index.html" class="mobile-sub-link" data-en="02. Construction &amp; Civil Works">02. BTP &amp; Construction</a></li>
           <li><a href="nettoyage-entretien/index.html" class="mobile-sub-link" data-en="03. Cleaning &amp; Maintenance">03. Nettoyage &amp; Entretien</a></li>
           <li><a href="voyages-tourisme/index.html" class="mobile-sub-link" data-en="04. Travel &amp; Tourism">04. Voyages &amp; Tourisme</a></li>
-          <li><a href="location-vehicules/index.html" class="mobile-sub-link" data-en="05. Vehicle Rental">05. Location de véhicules</a></li>
-          <li><a href="communication-digital/index.html" class="mobile-sub-link" data-en="06. Communication &amp; Digital">06. Communication &amp; Digital</a></li>
         </ul>
       </li>
-      <li class="mobile-nav-item"><a href="diaspora/index.html" class="mobile-nav-link" data-i18n="nav.diaspora">Diaspora</a></li>
-      <li class="mobile-nav-item"><a href="diaspora-foret-benin/index.html" class="mobile-nav-link"><span data-en="Benin Forest (DFB)">Forêt Bénin (DFB)</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a></li>
+      <li class="mobile-nav-item"><a href="diaspora-foret-benin/index.html" class="mobile-nav-link"><span data-en="Diaspora Forêt Bénin">Diaspora Forêt Bénin</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a></li>
       <li class="mobile-nav-item"><a href="a-propos/index.html" class="mobile-nav-link" data-i18n="nav.about">À propos</a></li>
       <li class="mobile-nav-item"><a href="contact/index.html" class="mobile-nav-link" data-i18n="nav.contact">Contact</a></li>
     </ul>
 
     <div class="mobile-drawer-footer">
-      <a href="https://wa.me/22997582037" target="_blank" rel="noopener" class="btn btn-whatsapp btn-full" style="margin-bottom: 12px;">
+      <a href="https://wa.me/2290197582037" target="_blank" rel="noopener" class="btn btn-whatsapp btn-full" style="margin-bottom: 12px;">
         <img src="public/images/whatsapp-icon.webp" alt="WhatsApp" style="width:28px;height:28px;object-fit:contain;vertical-align:middle;">
         <span data-i18n="nav.whatsappCta">Parler sur WhatsApp</span>
       </a>
-      <p style="color: #94A3B8; font-size: 0.82rem; text-align: center;">+229 97 58 20 37 · Cotonou, Bénin</p>
+      <p style="color: #94A3B8; font-size: 0.82rem; text-align: center;">+229 01 97 58 20 37 · Cotonou, Bénin</p>
     </div>
   </div>
 
@@ -218,21 +211,46 @@
     <!-- 1. HERO SECTION -->
     <section class="hero-section" aria-label="Introduction MBC Immobilier & Services">
       <div class="hero-bg-media">
-        <img src="public/images/hero-villa-benin.webp" alt="Villa moderne contemporaine à Cotonou au Bénin" class="hero-bg-img" fetchpriority="high">
+        <div class="hero-motion">
+          <img src="public/images/hero-villa-benin.webp" alt="Villa moderne contemporaine à Cotonou au Bénin" class="hero-bg-img" fetchpriority="high">
+          <svg class="hero-water" viewBox="0 0 1376 768" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <clipPath id="poolClip"><polygon points="489,567 871,499 1253,507 1244,522 848,673"/></clipPath>
+              <filter id="poolWater" filterUnits="userSpaceOnUse" x="470" y="488" width="800" height="200" color-interpolation-filters="sRGB">
+                <feTurbulence type="fractalNoise" baseFrequency="0.010 0.055" numOctaves="2" seed="7" result="noise">
+                  <animate attributeName="baseFrequency" dur="7s" values="0.010 0.055;0.013 0.070;0.010 0.055" repeatCount="indefinite"/>
+                  <animate attributeName="seed" dur="14s" values="7;8;9;10;7" calcMode="discrete" repeatCount="indefinite"/>
+                </feTurbulence>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+              </filter>
+              <linearGradient id="poolShine" x1="0" y1="0" x2="1" y2="0.25">
+                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                <stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#poolClip)">
+              <image href="public/images/hero-villa-benin.webp" x="0" y="0" width="1376" height="768" filter="url(#poolWater)"/>
+              <rect class="pool-shine" x="300" y="480" width="260" height="220" fill="url(#poolShine)">
+                <animate attributeName="x" dur="6s" values="300;1250" repeatCount="indefinite"/>
+              </rect>
+            </g>
+          </svg>
+        </div>
         <div class="hero-overlay"></div>
       </div>
       <div class="container hero-content">
-        <div class="badge-tag tag-white" data-i18n="hero.badge">IMMOBILIER &amp; SERVICES · BÉNIN</div>
+        <div class="badge-tag tag-white" data-en="MBC IMMOBILIER &amp; SERVICES SARL · BENIN">MBC IMMOBILIER &amp; SERVICES SARL · BÉNIN</div>
         <h1 class="hero-title">
           <span data-i18n="hero.titlePrefix">Vos projets méritent un </span><br>
           <em class="text-gold" data-i18n="hero.titleHighlight">partenaire de confiance.</em>
         </h1>
         <p class="hero-subtitle" data-i18n="hero.subtitle">
-          Immobilier, construction, nettoyage, voyages, location de véhicules et communication digitale : six départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.
+          Immobilier, construction, nettoyage et voyages : quatre départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.
         </p>
         <div class="hero-btn-group">
           <a href="#devis" class="btn btn-gold" data-i18n="hero.btnQuote">Demander un devis</a>
-          <a href="https://wa.me/22997582037?text=Bonjour%20MBC%2C%20je%20souhaite%20un%20accompagnement%20sur%20un%20projet." data-en-href="https://wa.me/22997582037?text=Hello%20MBC%2C%20I%20would%20like%20assistance%20with%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <a href="https://wa.me/2290197582037?text=Bonjour%20MBC%2C%20je%20souhaite%20un%20accompagnement%20sur%20un%20projet." data-en-href="https://wa.me/2290197582037?text=Hello%20MBC%2C%20I%20would%20like%20assistance%20with%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp">
             <img src="public/images/whatsapp-icon.webp" alt="WhatsApp" style="width:28px;height:28px;object-fit:contain;vertical-align:middle;">
             <span data-i18n="hero.btnWhatsapp">Parler sur WhatsApp</span>
           </a>
@@ -282,24 +300,16 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2L16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z"></path></svg>
             <span data-i18n="projectFinder.options.travel">Voyage</span>
           </a>
-          <a href="location-vehicules/index.html#devis-vehicules" class="finder-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
-            <span data-i18n="projectFinder.options.car">Véhicule</span>
-          </a>
-          <a href="communication-digital/index.html#devis-digital" class="finder-pill">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-            <span data-i18n="projectFinder.options.digital">Digital &amp; Com</span>
-          </a>
         </div>
       </div>
     </section>
 
-    <!-- 3. NOS SIX DÉPARTEMENTS D'EXPERTISE -->
+    <!-- 3. NOS QUATRE DÉPARTEMENTS D'EXPERTISE -->
     <section class="section-pad" id="departements" aria-labelledby="dept-heading">
       <div class="container">
         <div class="section-head fade-in-up">
           <div class="badge-tag" data-i18n="departmentsSection.tag">EXPERTISE PLURIDISCIPLINAIRE</div>
-          <h2 class="section-title" id="dept-heading" data-i18n="departmentsSection.title">Nos six départements d'expertise</h2>
+          <h2 class="section-title" id="dept-heading" data-i18n="departmentsSection.title">Nos quatre départements d'expertise</h2>
           <p class="section-subtitle" data-i18n="departmentsSection.subtitle">Une offre globale structurée pour répondre avec rigueur à l'ensemble de vos besoins professionnels et patrimoniaux.</p>
         </div>
 
@@ -383,70 +393,46 @@
               </div>
             </div>
           </article>
-
-          <!-- 05 Location de véhicules -->
-          <article class="dept-card fade-in-up">
-            <div class="dept-card-media">
-              <img src="public/images/dept-vehicules.webp" alt="Flotte de berlines et SUV de standing à Cotonou" class="dept-card-img" loading="lazy">
-              <span class="dept-number-badge">05</span>
-            </div>
-            <div class="dept-card-accent-bar" style="background-color: var(--accent-vehicules);"></div>
-            <div class="dept-card-body">
-              <h3 class="dept-card-title" data-en="Vehicle Rental">Location de véhicules</h3>
-              <p class="dept-card-tagline" data-en="Short or long term, with or without chauffeur">Courte ou longue durée, avec ou sans chauffeur</p>
-              <p class="dept-card-desc" data-en="Executive sedans, rugged SUVs and modern minivans with comprehensive insurance, available with bilingual professional chauffeurs or self-drive.">Berlines de direction, SUV robustes et minibus récents et assurés tous risques, mis à disposition avec chauffeurs professionnels bilingues ou en autonome.</p>
-              <div class="dept-card-footer">
-                <a href="location-vehicules/index.html" class="dept-card-link">
-                  <span data-i18n="departmentsSection.cardLink">Découvrir le département</span>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 06 Communication & Digital -->
-          <article class="dept-card fade-in-up">
-            <div class="dept-card-media">
-              <img src="public/images/dept-communication.webp" alt="Agence digitale et créative à Cotonou Bénin" class="dept-card-img" loading="lazy">
-              <span class="dept-number-badge">06</span>
-            </div>
-            <div class="dept-card-accent-bar" style="background-color: var(--accent-communication);"></div>
-            <div class="dept-card-body">
-              <h3 class="dept-card-title" data-en="Communication &amp; Digital">Communication &amp; Digital</h3>
-              <p class="dept-card-tagline" data-en="Websites, logos, advertising, social media">Sites web, logos, publicité, réseaux sociaux</p>
-              <p class="dept-card-desc" data-en="High-end web platforms, brand identity &amp; style guides, print advertising materials and targeted social media campaign management.">Conception de plateformes web haut de gamme, création de chartes graphiques de marque, supports publicitaires print et pilotage de campagnes sur les réseaux sociaux.</p>
-              <div class="dept-card-footer">
-                <a href="communication-digital/index.html" class="dept-card-link">
-                  <span data-i18n="departmentsSection.cardLink">Découvrir le département</span>
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                </a>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
 
-    <!-- BANNIÈRE NOUVEAU PROGRAMME : DIASPORA FORÊT BÉNIN (DFB) -->
-    <section class="dfb-home-banner" aria-label="Nouveau programme Diaspora Forêt Bénin">
-      <img src="images/dfb/dfb-foret-teck.jpg" alt="Forêt de teck du programme Diaspora Forêt Bénin (DFB)" class="dfb-home-banner-bg" loading="lazy">
+    <!-- BIENS DISPONIBLES (3 derniers) -->
+    <section class="section-pad bg-pearl" aria-labelledby="biens-home-heading" data-hide-if-empty>
+      <div class="container">
+        <div class="section-head fade-in-up">
+          <div class="badge-tag" data-en="LISTINGS">ANNONCES</div>
+          <h2 class="section-title" id="biens-home-heading" data-en="Our available properties">Nos biens disponibles</h2>
+          <p class="section-subtitle" data-en="Apartments, houses and offices selected by our team. Book your viewing on WhatsApp.">Appartements, maisons et bureaux sélectionnés par notre équipe. Programmez votre visite sur WhatsApp.</p>
+        </div>
+        <div id="biens-grid" class="biens-grid" data-max="3"></div>
+        <div style="text-align:center;margin-top:32px;">
+          <a href="biens-disponibles/index.html" class="btn btn-gold" data-en="See all available properties">Voir tous les biens disponibles</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMME DIASPORA FORÊT BÉNIN (DFB) -->
+    <section class="dfb-home-banner" aria-label="Programme Diaspora Forêt Bénin">
+      <img src="images/dfb/dfb-foret-teck.jpg" alt="" class="dfb-home-banner-bg" loading="lazy">
       <div class="dfb-home-banner-overlay"></div>
-      <div class="container dfb-home-banner-inner">
-        <div style="max-width: 700px;">
-          <div class="badge-tag tag-white" data-en="NEW PROGRAM · DIASPORA">NOUVEAU PROGRAMME · DIASPORA</div>
-          <h2 class="section-title" style="color: #FFFFFF; margin-top: 10px;" data-en="New Program: Diaspora Forêt Bénin">Nouveau programme : Diaspora Forêt Bénin</h2>
-          <p style="font-style: italic; color: #F2D27A; font-size: 1.08rem; font-weight: 600; margin-top: 8px;">
+      <div class="container dfb-home-grid">
+        <div class="dfb-home-text">
+          <div class="badge-tag tag-white" data-en="A MBC PROGRAM · DIASPORA">PROGRAMME DE MBC · DIASPORA</div>
+          <h2 class="dfb-home-title" data-en-html="The &lt;span&gt;Diaspora Forêt Bénin&lt;/span&gt; Program">Programme <span>Diaspora Forêt Bénin</span></h2>
+          <p class="dfb-home-slogan">
             <span data-en="&ldquo;Invest in land. Plant today. Build for tomorrow.&rdquo;">« Investir dans la terre. Planter aujourd'hui. Construire pour demain. »</span>
           </p>
           <ul class="dfb-home-bullets">
             <li data-en="1 secured hectare">1 hectare sécurisé</li>
-            <li data-en="5-year monitored plantation">Plantation suivie 5 ans</li>
-            <li data-en="Payment up to 24 months">Paiement jusqu'à 24 mois</li>
+            <li data-en="Plantation monitored for 5 years">Plantation suivie sur 5 ans</li>
+            <li data-en="Payment up to 36 months">Paiement jusqu'à 36 mois</li>
           </ul>
-        </div>
-        <div>
           <a href="diaspora-foret-benin/index.html" class="btn btn-gold" data-en="Discover the Program">Découvrir le programme</a>
         </div>
+        <a href="diaspora-foret-benin/index.html" class="dfb-home-visual" aria-label="Découvrir le programme Diaspora Forêt Bénin">
+          <img src="images/dfb/dfb-banniere-site-pilote.jpg" alt="Diaspora Forêt Bénin, programme de MBC : site pilote, projet foncier et forestier. Planter aujourd'hui, construire pour demain." width="1080" height="720" loading="lazy">
+        </a>
       </div>
     </section>
 
@@ -454,10 +440,15 @@
     <section class="section-pad bg-pearl" aria-labelledby="journey-heading">
       <div class="container">
         <div class="section-head fade-in-up">
-          <div class="badge-tag" data-i18n="journeyAtoZ.tag">LE PARCOURS CLÉ EN MAIN</div>
+          <div class="badge-tag" data-i18n="journeyAtoZ.tag">PARCOURS CLÉ EN MAIN</div>
           <h2 class="section-title" id="journey-heading" data-i18n="journeyAtoZ.title">De A à Z : votre patrimoine entre de bonnes mains</h2>
           <p class="section-subtitle" data-i18n="journeyAtoZ.subtitle">Un cycle complet et sécurisé pour concrétiser, valoriser et rentabiliser votre investissement immobilier au Bénin.</p>
         </div>
+
+        <figure class="journey-visual fade-in-up">
+          <img src="public/images/dept-btp.webp" alt="Ingénieurs béninois sur un chantier de construction suivi par MBC" loading="lazy" width="1376" height="768">
+          <figcaption><span data-en="From the plot to rental income">De la parcelle au revenu locatif</span></figcaption>
+        </figure>
 
         <div class="steps-timeline-wrap">
           <div class="steps-timeline">
@@ -533,13 +524,24 @@
       <div class="container">
         <div class="fixed-rent-grid">
           <div class="fade-in-up">
-            <div class="badge-tag tag-white" data-i18n="fixedRentHighlight.badge">INNOVATION MBC · IDÉAL DIASPORA</div>
-            <h2 class="section-title text-white" id="fixed-rent-heading" style="color: #FFFFFF;" data-i18n="fixedRentHighlight.title">Formule Loyer Fixe Garanti</h2>
-            <p class="text-gold" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 20px;" data-i18n="fixedRentHighlight.punchline">
-              Vous connaissez votre revenu. Nous prenons en charge le risque locatif convenu.
-            </p>
-            <p style="color: #CBD5E1; font-size: 1.05rem; line-height: 1.7; margin-bottom: 30px;" data-i18n="fixedRentHighlight.explanation">
-              Finies les incertitudes de vacances locatives et de retards de paiement. MBC évalue votre logement, convient d'un montant mensuel fixe contractuel et vous verse votre revenu chaque mois avec ponctualité, même si le logement subit une vacance temporaire.
+            <div class="badge-tag tag-white" data-en="PROPERTY MANAGEMENT">GESTION LOCATIVE</div>
+            <h2 class="section-title text-white" id="fixed-rent-heading" style="color: #FFFFFF;" data-en="2 packages to choose from">2 formules au choix</h2>
+            <div class="rent-formulas">
+              <div class="rent-formula">
+                <span class="rent-formula-num">1</span>
+                <div>
+                  <strong data-en="Contract-based management">Gestion sur contrat</strong>
+                </div>
+              </div>
+              <div class="rent-formula rent-formula-gold">
+                <span class="rent-formula-num">2</span>
+                <div>
+                  <strong data-en="100% guaranteed collection">Recouvrement 100 % garanti</strong>
+                </div>
+              </div>
+            </div>
+            <p style="color: #CBD5E1; font-size: 1.05rem; line-height: 1.7; margin-bottom: 30px;" data-en="With the second package, no more uncertainty over vacancies or late payments. MBC appraises your property, agrees on a contractual monthly amount and pays you your income every month, on time.">
+              Avec la deuxième formule, finies les incertitudes liées aux vacances locatives et aux retards de paiement. MBC évalue votre logement, convient d'un montant mensuel contractuel et vous verse votre revenu chaque mois avec ponctualité.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 16px;">
               <a href="immobilier/gestion-locative/index.html#devis-gestion" class="btn btn-gold" data-i18n="fixedRentHighlight.btnEstimate">Faire évaluer mon bien</a>
@@ -550,17 +552,17 @@
           <!-- Example Card with Counter Animation -->
           <div class="fixed-rent-example-card fade-in-up">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
-              <span style="font-family: var(--font-heading); font-size: 0.85rem; font-weight: 800; color: var(--color-gold-light); text-transform: uppercase; letter-spacing: 1px;" data-i18n="fixedRentHighlight.exampleCard.title">Exemple illustratif concret</span>
+              <span style="font-family: var(--font-heading); font-size: 0.85rem; font-weight: 800; color: var(--color-gold-light); text-transform: uppercase; letter-spacing: 1px;" data-en="Your guaranteed monthly income">Votre rente mensuelle garantie</span>
               <span style="background-color: var(--color-red-mbc); color: #FFF; font-size: 0.75rem; font-weight: 800; padding: 2px 8px; border-radius: 4px;" data-en="PEACE OF MIND">SÉRÉNITÉ</span>
             </div>
             <div class="fixed-rent-amount-box">
               <div class="counter-value">
-                <span class="animate-counter" data-target="150000">150 000</span> FCFA
+                <span class="animate-counter" data-target="600000">600 000</span> FCFA
               </div>
-              <div class="counter-period" data-i18n="fixedRentHighlight.exampleCard.period">/ mois versé au propriétaire</div>
+              <div class="counter-period" data-en="/ month (example, based on the appraisal of your property)">/ mois (exemple, selon l'évaluation de votre bien)</div>
             </div>
-            <p style="color: #E2E8F0; font-size: 0.92rem; line-height: 1.6;" data-i18n="fixedRentHighlight.exampleCard.scenario">
-              Même si le logement traverse une période de vacance temporaire ou un retard d'impayé locataire, votre paiement fixe convenu est versé selon les stipulations du contrat.
+            <p style="color: #E2E8F0; font-size: 0.92rem; line-height: 1.6;" data-en="Even if the property goes through a temporary vacancy or a tenant payment delay, your agreed payment is maintained and paid according to the terms of the contract.">
+              Même si le logement traverse une période de vacance temporaire ou un retard d'impayé du locataire, votre paiement convenu est maintenu et versé selon les termes du contrat.
             </p>
             <div class="fixed-rent-disclaimer" data-i18n="fixedRentHighlight.exampleCard.disclaimer">
               Sous réserve d'évaluation préalable du bien et des conditions spécifiques prévues au contrat individuel.
@@ -609,7 +611,7 @@
 
             <div style="display: flex; flex-wrap: wrap; gap: 16px;">
               <a href="diaspora/index.html" class="btn btn-royal" data-i18n="diasporaSection.btnDiscover">Découvrir l'offre Diaspora</a>
-              <a href="https://wa.me/22997582037?text=Bonjour%20MBC%2C%20je%20vis%20%C3%A0%20l%27%C3%A9tranger%20et%20je%20souhaite%20des%20informations%20pour%20la%20Diaspora." target="_blank" rel="noopener" class="btn btn-whatsapp" data-en-href="https://wa.me/22997582037?text=Hello%20MBC%2C%20I%20live%20abroad%20and%20would%20like%20information%20for%20the%20Diaspora." data-i18n="diasporaSection.btnScheduleCall">Échanger sur WhatsApp</a>
+              <a href="https://wa.me/2290197582037?text=Bonjour%20MBC%2C%20je%20vis%20%C3%A0%20l%27%C3%A9tranger%20et%20je%20souhaite%20des%20informations%20pour%20la%20Diaspora." target="_blank" rel="noopener" class="btn btn-whatsapp" data-en-href="https://wa.me/2290197582037?text=Hello%20MBC%2C%20I%20live%20abroad%20and%20would%20like%20information%20for%20the%20Diaspora." data-i18n="diasporaSection.btnScheduleCall">Échanger sur WhatsApp</a>
             </div>
           </div>
         </div>
@@ -632,7 +634,7 @@
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
             </div>
             <h3 class="pillar-title" data-en="A single dedicated contact">Un interlocuteur unique</h3>
-            <p class="pillar-desc" data-en="No more juggling multiple intermediaries. One dedicated advisor coordinates your projects across all six departments.">Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des six départements.</p>
+            <p class="pillar-desc" data-en="No more juggling multiple intermediaries. One dedicated advisor coordinates your projects across all four departments.">Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des quatre départements.</p>
           </div>
 
           <!-- Pilier 2 -->
@@ -641,7 +643,7 @@
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
             </div>
             <h3 class="pillar-title" data-en="A complete ecosystem">Une offre complète</h3>
-            <p class="pillar-desc" data-en="From bare land to rental management, along with cleaning, travel and corporate vehicle fleet services.">Du terrain nu jusqu'à la gestion locative, en passant par le nettoyage, vos voyages et vos véhicules d'entreprise.</p>
+            <p class="pillar-desc" data-en="From bare land to rental management, along with cleaning and travel services.">Du terrain nu jusqu'à la gestion locative, en passant par le nettoyage et vos voyages.</p>
           </div>
 
           <!-- Pilier 3 -->
@@ -739,7 +741,7 @@
         <p class="cta-banner-subtitle" data-i18n="ctaFinal.subtitle">Prenez contact avec les conseillers de MBC IMMOBILIER &amp; SERVICES SARL dès aujourd'hui.</p>
         <div class="cta-btn-group">
           <a href="contact/index.html" class="btn btn-royal" data-i18n="ctaFinal.btnQuote">Demander mon devis</a>
-          <a href="https://wa.me/22997582037?text=Bonjour%20MBC%2C%20je%20souhaite%20un%20devis%20personnalis%C3%A9." data-en-href="https://wa.me/22997582037?text=Hello%20MBC%2C%20I%20would%20like%20a%20personalized%20quote." target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <a href="https://wa.me/2290197582037?text=Bonjour%20MBC%2C%20je%20souhaite%20un%20devis%20personnalis%C3%A9." data-en-href="https://wa.me/2290197582037?text=Hello%20MBC%2C%20I%20would%20like%20a%20personalized%20quote." target="_blank" rel="noopener" class="btn btn-whatsapp">
             <img src="public/images/whatsapp-icon.webp" alt="WhatsApp" style="width:28px;height:28px;object-fit:contain;vertical-align:middle;">
             <span data-i18n="ctaFinal.btnWhatsapp">Échanger sur WhatsApp</span>
           </a>
@@ -754,7 +756,7 @@
       <div class="footer-grid">
         <!-- Col 1: Brand & Logo -->
         <div>
-          <img src="public/images/logo-mbc-light.png" alt="MBC IMMOBILIER & SERVICES SARL" class="footer-logo">
+          <img src="public/images/logo-mbc.png" alt="MBC IMMOBILIER & SERVICES SARL" class="footer-logo">
           <p class="footer-about" data-i18n="footer.about">
             MBC IMMOBILIER &amp; SERVICES SARL (Mahalakshmi Business Center) est une entreprise multiservices de référence basée à Cotonou, accompagnant particuliers, entreprises, investisseurs et membres de la diaspora.
           </p>
@@ -765,14 +767,12 @@
 
         <!-- Col 2: Départements -->
         <div>
-          <h3 class="footer-col-title" data-i18n="footer.departments">Nos six départements</h3>
+          <h3 class="footer-col-title" data-i18n="footer.departments">Nos quatre départements</h3>
           <ul class="footer-links-list">
             <li><a href="immobilier/index.html" class="footer-link" data-en="01. Real Estate">01. Immobilier</a></li>
             <li><a href="btp-construction/index.html" class="footer-link" data-en="02. Construction &amp; Civil Works">02. BTP &amp; Construction</a></li>
             <li><a href="nettoyage-entretien/index.html" class="footer-link" data-en="03. Cleaning &amp; Maintenance">03. Nettoyage &amp; Entretien</a></li>
             <li><a href="voyages-tourisme/index.html" class="footer-link" data-en="04. Travel &amp; Tourism">04. Voyages &amp; Tourisme</a></li>
-            <li><a href="location-vehicules/index.html" class="footer-link" data-en="05. Vehicle Rental">05. Location de véhicules</a></li>
-            <li><a href="communication-digital/index.html" class="footer-link" data-en="06. Communication &amp; Digital">06. Communication &amp; Digital</a></li>
           </ul>
         </div>
 
@@ -783,7 +783,7 @@
             <li><a href="index.html" class="footer-link" data-i18n="nav.home">Accueil</a></li>
             <li><a href="immobilier/gestion-locative/index.html" class="footer-link" style="color: var(--color-gold-light);" data-en="Guaranteed Fixed Rent">Loyer fixe garanti</a></li>
             <li><a href="diaspora/index.html" class="footer-link" data-i18n="nav.diaspora">Espace Diaspora</a></li>
-            <li><a href="diaspora-foret-benin/index.html" class="footer-link"><span data-en="Benin Forest (DFB)">Forêt Bénin (DFB)</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a></li>
+            <li><a href="diaspora-foret-benin/index.html" class="footer-link"><span data-en="Diaspora Forêt Bénin">Diaspora Forêt Bénin</span> <span class="nav-badge-new" data-en="New">Nouveau</span></a></li>
             <li><a href="a-propos/index.html" class="footer-link" data-i18n="nav.about">À propos de MBC</a></li>
             <li><a href="contact/index.html" class="footer-link" data-i18n="nav.contact">Nous contacter</a></li>
             <li><a href="mentions-legales/index.html" class="footer-link" data-i18n="footer.legalNotice" data-en="Legal Notice">Mentions légales</a></li>
@@ -793,15 +793,16 @@
 
         <!-- Col 4: Contacts & Siège -->
         <div>
-          <h3 class="footer-col-title" data-i18n="footer.contact">Contact &amp; Siège</h3>
-          
+          <h3 class="footer-col-title" data-en="Contact &amp; Headquarters">Contact &amp; Siège</h3>
+
           <div class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            <div>
-              <div style="font-weight: 700; color: #FFFFFF;" data-en="Main Line / WhatsApp:">Standard / WhatsApp :</div>
-              <a href="tel:+22997582037" class="config-primary-phone" style="color: var(--color-gold-light);">+229 97 58 20 37</a><br>
-              <span style="font-size: 0.85rem; color: #CBD5E1;">USA : <a href="tel:+18595296838" style="color: #CBD5E1;">+1 (859) 529-6838</a></span><br>
-              <span style="font-size: 0.85rem; color: #94A3B8;">+229 01 97 58 20 37 · +229 01 57 63 63 72</span>
+            <div class="footer-phones">
+              <div style="font-weight: 700; color: #FFFFFF;" data-en="Phone / WhatsApp:">Téléphone / WhatsApp :</div>
+              <a href="tel:+2290197582037" style="color: var(--color-gold-light); font-weight: 700;">+229 01 97 58 20 37</a>
+              <a href="tel:+2290153779191" style="color: #CBD5E1;">+229 01 53 77 91 91</a>
+              <a href="tel:+2290157636372" style="color: #CBD5E1;">+229 01 57 63 63 72</a>
+              <a href="tel:+18595296838" style="color: #CBD5E1;"><span data-en="USA:">USA :</span> +1 (859) 529-6838</a>
             </div>
           </div>
 
@@ -814,12 +815,21 @@
           </div>
 
           <div class="footer-contact-item">
+            <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            <div>
+              <div style="font-weight: 700; color: #FFFFFF;" data-en="Facebook page:">Page Facebook :</div>
+              <a href="https://www.facebook.com/search/top?q=MBC%20IMMOBILIER%20%26%20SERVICES" target="_blank" rel="noopener" class="footer-fb-link" style="color: #CBD5E1;">MBC IMMOBILIER &amp; SERVICES</a>
+            </div>
+          </div>
+
+          <div class="footer-contact-item">
             <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
             <div>
               <div style="font-weight: 700; color: #FFFFFF;" data-en="Headquarters:">Siège social :</div>
-              <span class="config-address" data-en="Cotonou, Republic of Benin">Cotonou, République du Bénin</span>
+              <span class="config-address">Quartier Agla, Cotonou, Bénin</span>
             </div>
           </div>
+
 
           <div class="config-rccm" style="font-size: 0.82rem; color: #64748B; margin-top: 8px;"></div>
           <div class="config-ifu" style="font-size: 0.82rem; color: #64748B;"></div>
@@ -851,8 +861,6 @@
         <li><a href="#" class="whatsapp-dept-link" data-dept="btp"><span data-en="02. Construction &amp; Civil Works">02. BTP &amp; Construction</span> <span>→</span></a></li>
         <li><a href="#" class="whatsapp-dept-link" data-dept="nettoyage"><span data-en="03. Cleaning &amp; Maintenance">03. Nettoyage &amp; Entretien</span> <span>→</span></a></li>
         <li><a href="#" class="whatsapp-dept-link" data-dept="voyages"><span data-en="04. Travel &amp; Tourism">04. Voyages &amp; Tourisme</span> <span>→</span></a></li>
-        <li><a href="#" class="whatsapp-dept-link" data-dept="vehicules"><span data-en="05. Vehicle Rental">05. Location de véhicules</span> <span>→</span></a></li>
-        <li><a href="#" class="whatsapp-dept-link" data-dept="communication"><span data-en="06. Communication &amp; Digital">06. Communication &amp; Digital</span> <span>→</span></a></li>
       </ul>
     </div>
     <button type="button" class="floating-whatsapp-btn" aria-label="Contacter MBC sur WhatsApp">
@@ -862,11 +870,11 @@
 
   <!-- Mobile Sticky Bottom Bar (Appeler · WhatsApp · Devis) -->
   <nav class="mobile-sticky-bar" aria-label="Actions rapides mobiles">
-    <a href="tel:+22997582037" class="sticky-bar-btn">
+    <a href="tel:+2290197582037" class="sticky-bar-btn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
       <span data-en="Call">Appeler</span>
     </a>
-    <a href="https://wa.me/22997582037" target="_blank" rel="noopener" class="sticky-bar-btn sticky-wa">
+    <a href="https://wa.me/2290197582037" target="_blank" rel="noopener" class="sticky-bar-btn sticky-wa">
       <img src="public/images/whatsapp-icon.webp" alt="WhatsApp" style="width:28px;height:28px;object-fit:contain;vertical-align:middle;">
       <span>WhatsApp</span>
     </a>
@@ -878,6 +886,9 @@
 
   <!-- Configuration and Core JS Scripts -->
   <script src="config.js"></script>
+  <script>window.MBC_BASE = "";</script>
+  <script src="annonces.js?v=2"></script>
+  <script src="js/biens.js?v=3"></script>
   <script src="js/main.js?v=20261201"></script>
 </body>
 </html>
