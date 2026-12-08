@@ -22,14 +22,19 @@ const SITE_CONFIG = {
   },
   contacts: {
     primaryPhone: {
+      display: "+229 01 53 77 91 91",
+      raw: "2290153779191",
+      waUrl: "https://wa.me/2290153779191",
+      label: "Standard / Appels (numéro principal)",
+      isPrimary: true
+    },
+    whatsapp: {
       display: "+229 01 97 58 20 37",
       raw: "2290197582037",
       waUrl: "https://wa.me/2290197582037",
-      label: "Standard / WhatsApp Principal",
-      isPrimary: true
+      label: "WhatsApp"
     },
     secondaryPhones: [
-      { display: "+229 01 53 77 91 91", raw: "2290153779191", waUrl: "https://wa.me/2290153779191", label: "Ligne 2" },
       { display: "+229 01 57 63 63 72", raw: "2290157636372", waUrl: "https://wa.me/2290157636372", label: "Ligne 3" },
       { display: "+1 (859) 529-6838", raw: "18595296838", waUrl: "https://wa.me/18595296838", label: "Ligne USA" }
     ],

@@ -103,7 +103,7 @@
     ]
   },
   "fixedRentHighlight": {
-    "badge": "MBC INNOVATION · IDEAL FOR DIASPORA",
+    "badge": "MBC INNOVATION · IDEAL FOR DIASPORA & EVERY OWNER",
     "title": "Guaranteed Fixed Rent Package",
     "punchline": "Predictable guaranteed income. We assume the agreed rental risk.",
     "explanation": "No more anxiety over tenant vacancies or payment defaults. MBC appraises your property, agrees on a contractual fixed monthly payout, and remits your rental income on time every month.",
@@ -410,7 +410,7 @@
     "gestionLocative": "Hello MBC, new inquiry — RENTAL MANAGEMENT\n• Property type: {type}\n• Neighborhood: {ville}\n• Units/Rooms: {pieces}\n• Current rent: {loyer}\n• Package: {formule}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
     "btp": "Hello MBC, new inquiry — CONSTRUCTION & CIVIL WORKS\n• Project scope: {type}\n• Location: {ville}\n• Surface: {surface}\n• Budget: {budget}\n• Timeline: {delai}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
     "nettoyage": "Hello MBC, new inquiry — CLEANING & MAINTENANCE\n• Facility type: {type}\n• Surface: {surface}\n• Frequency: {frequence}\n• Preferred date: {date}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
-    "voyages": "Hello MBC, new inquiry — TRAVEL & TOURISM\n• Departure: {depart}\n• Destination: {destination}\n• Dates: {dates}\n• Passengers: {voyageurs}\n• Cabin: {classe}\n• Hotel needed: {hotel}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
+    "voyages": "Hello MBC, new inquiry — TRAVEL & TOURISM\n• Service needed: {prestation}\n• Departure: {depart}\n• Destination: {destination}\n• Dates: {dates}\n• Passengers: {voyageurs}\n• Cabin: {classe}\n• Hotel needed: {hotel}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
     "vehicules": "Hello MBC, new inquiry — VEHICLE RENTAL\n• Category: {categorie}\n• Chauffeur: {chauffeur}\n• Dates/Duration: {dates}\n• Pickup city: {ville}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
     "communication": "Hello MBC, new inquiry — COMMUNICATION & DIGITAL\n• Business: {entreprise}\n• Service needed: {prestation}\n• Timeline: {delai}\n• Budget: {budget}\n• Name: {nom}\n• Phone: {tel}\n• Country: {pays}\n• Message: {message}",
     "diaspora": "Hello MBC, new inquiry — DIASPORA PROGRAM\n• Country of residence: {pays}\n• Project scope: {projet}\n• Timeline: {delai}\n• Name: {nom}\n• Phone: {tel}\n• Message: {message}"

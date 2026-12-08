@@ -3,7 +3,7 @@
   'use strict';
   var BASE = window.MBC_BASE || '';
   var WA = '2290197582037';
-  var TEL = '+2290197582037';
+  var TEL = '+2290153779191';
 
   function lang() { return document.documentElement.lang === 'en' ? 'en' : 'fr'; }
   function t(o) { if (o == null) return ''; if (typeof o === 'string') return o; return o[lang()] || o.fr || ''; }
@@ -128,7 +128,7 @@
             '<h2 class="bien-side-h">' + t(L.conditions) + '</h2>' +
             '<dl class="bien-conditions">' + a.conditions.map(function (k) { var v = t(k); return '<div><dt>' + esc(v[0]) + '</dt><dd>' + esc(v[1]) + '</dd></div>'; }).join('') + '</dl>' +
             '<a class="btn btn-whatsapp btn-full" target="_blank" rel="noopener" href="' + waUrl(a) + '"><img src="' + BASE + 'public/images/whatsapp-icon.webp" alt="" style="width:24px;height:24px;object-fit:contain;vertical-align:middle;"> ' + t(L.visit) + '</a>' +
-            '<a class="btn btn-outline-royal btn-full bien-call" href="tel:' + TEL + '">' + ICON.phone + ' ' + t(L.call) + ' · +229 01 97 58 20 37</a>' +
+            '<a class="btn btn-outline-royal btn-full bien-call" href="tel:' + TEL + '">' + ICON.phone + ' ' + t(L.call) + ' · +229 01 53 77 91 91</a>' +
           '</aside>' +
           '<div class="bien-details">' +
             '<div class="bien-block"><h2>' + t(L.desc) + '</h2><p>' + esc(t(a.accroche)) + '</p></div>' +

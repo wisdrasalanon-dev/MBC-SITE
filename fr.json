@@ -82,7 +82,7 @@
     ]
   },
   "fixedRentHighlight": {
-    "badge": "INNOVATION MBC · IDÉAL DIASPORA",
+    "badge": "INNOVATION MBC · IDÉAL DIASPORA ET TOUT PROPRIÉTAIRE",
     "title": "Formule Loyer Fixe Garanti",
     "punchline": "Vous connaissez votre revenu. Nous prenons en charge le risque locatif convenu.",
     "explanation": "Finies les incertitudes de vacances locatives et de retards de paiement. MBC évalue votre logement, convient d'un montant mensuel fixe contractuel et vous verse votre revenu chaque mois avec ponctualité.",
@@ -342,7 +342,7 @@
     "gestionLocative": "Bonjour MBC, nouvelle demande — GESTION LOCATIVE\n• Type de bien : {type}\n• Quartier : {ville}\n• Pièces : {pieces}\n• Loyer actuel : {loyer}\n• Formule souhaitée : {formule}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
     "btp": "Bonjour MBC, nouvelle demande — BTP & CONSTRUCTION\n• Type de projet : {type}\n• Localisation : {ville}\n• Superficie : {surface}\n• Budget : {budget}\n• Délai : {delai}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
     "nettoyage": "Bonjour MBC, nouvelle demande — NETTOYAGE & ENTRETIEN\n• Type de local : {type}\n• Superficie : {surface}\n• Fréquence : {frequence}\n• Date souhaitée : {date}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
-    "voyages": "Bonjour MBC, nouvelle demande — VOYAGES & TOURISME\n• Départ : {depart}\n• Destination : {destination}\n• Dates : {dates}\n• Voyageurs : {voyageurs}\n• Classe : {classe}\n• Hôtel souhaité : {hotel}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
+    "voyages": "Bonjour MBC, nouvelle demande — VOYAGES & TOURISME\n• Service souhaité : {prestation}\n• Départ : {depart}\n• Destination : {destination}\n• Dates : {dates}\n• Voyageurs : {voyageurs}\n• Classe : {classe}\n• Hôtel souhaité : {hotel}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
     "vehicules": "Bonjour MBC, nouvelle demande — LOCATION DE VÉHICULES\n• Catégorie : {categorie}\n• Chauffeur : {chauffeur}\n• Durée / Dates : {dates}\n• Prise en charge : {ville}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
     "communication": "Bonjour MBC, nouvelle demande — COMMUNICATION & DIGITAL\n• Entreprise : {entreprise}\n• Prestation : {prestation}\n• Délai : {delai}\n• Budget : {budget}\n• Nom : {nom}\n• Tél : {tel}\n• Pays : {pays}\n• Message : {message}",
     "diaspora": "Bonjour MBC, nouvelle demande — ESPACE DIASPORA\n• Pays de résidence : {pays}\n• Nature du projet : {projet}\n• Échéance : {delai}\n• Nom : {nom}\n• Tél : {tel}\n• Message : {message}"
