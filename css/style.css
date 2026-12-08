@@ -2370,3 +2370,27 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
 .hero-water { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .pool-shine { mix-blend-mode: soft-light; }
 @media (prefers-reduced-motion: reduce) { .hero-motion { animation: none; } .hero-water { display: none; } }
+
+
+/* ============================================================
+   ACCUEIL — Grand logo MBC en premier visuel (demande client)
+   Carte blanche (comme l'en-tête) : mobile = centré au-dessus du titre,
+   ordinateur = grand à droite de l'image d'accueil.
+   ============================================================ */
+.hero-section { flex-direction: column; justify-content: center; }
+.hero-brand-showcase { position: relative; z-index: 3; display: flex; justify-content: center; margin: 0 0 26px; }
+.hero-brand-card { width: min(70vw, 280px); padding: 16px; border-radius: 28px; background: #FFFFFF;
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.5), 0 0 0 6px rgba(255, 255, 255, 0.18);
+  animation: heroBrandFloat 9s ease-in-out infinite alternate; }
+.hero-brand-card img { display: block; width: 100%; height: auto; }
+@keyframes heroBrandFloat { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+@media (min-width: 992px) {
+  .hero-section { flex-direction: row; justify-content: flex-start; }
+  .hero-brand-showcase { position: absolute; z-index: 3; right: max(4vw, 24px); top: 50%; margin: 0; transform: translateY(-46%); }
+  .hero-brand-card { width: clamp(300px, 28vw, 470px); padding: clamp(18px, 2vw, 30px); border-radius: 36px; }
+  .hero-section .hero-content {
+    margin-left: max(0px, calc((100% - var(--container-max)) / 2)); margin-right: 0;
+    max-width: min(860px, calc(100% - clamp(300px, 28vw, 470px) - 4vw - 56px - max(0px, calc((100% - var(--container-max)) / 2))));
+  }
+}
+@media (prefers-reduced-motion: reduce) { .hero-brand-card { animation: none; } }
