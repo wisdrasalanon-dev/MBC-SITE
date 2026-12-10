@@ -266,8 +266,8 @@
       "fixedAmount": "150 000 FCFA",
       "fixedAmountTextFR": "Loyer fixe convenu versé au propriétaire chaque mois",
       "fixedAmountTextEN": "Fixed monthly income remitted to property owner",
-      "marketScenarioFR": "Exemple : bien loué 180 000 FCFA sur le marché. Le propriétaire reçoit ses 150 000 FCFA fixes chaque mois, même en cas de vacance temporaire ou de retard de l'occupant. La différence constitue la marge brute de MBC pour couvrir la gestion et les risques pris en charge.",
-      "marketScenarioEN": "Illustrative example: property subleased at 180,000 FCFA. The owner reliably receives 150,000 FCFA every month, even during tenant turnover or delay. The margin represents MBC's gross buffer covering operational oversight and assumed risks.",
+      "marketScenarioFR": "Exemple : le propriétaire reçoit ses 150 000 FCFA fixes chaque mois, même en cas de vacance temporaire ou de retard de l'occupant. MBC est libre de fixer aux locataires ses propres conditions de sous-location pour rémunérer sa gestion et couvrir les risques qui sont pris en charge.",
+      "marketScenarioEN": "Illustrative example: the owner reliably receives 150,000 FCFA every month, even during tenant turnover or delay. MBC is free to set its own sub-letting conditions with tenants in order to remunerate its management and cover the risks it assumes.",
       "disclaimerFR": "Exemple purement illustratif, sans valeur d'engagement contractuel. Les conditions définitives (montant, durée, entretien, réparations, assurances, résiliation et exceptions) sont fixées individuellement après évaluation du bien.",
       "disclaimerEN": "Illustrative example with no binding contractual obligation. Final terms (amount, duration, repairs, insurance, termination, exceptions) are defined individually upon physical inspection and property appraisal."
     }
