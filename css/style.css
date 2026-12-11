@@ -2395,3 +2395,13 @@ html[lang="en"] [data-lang-block="fr"] { display: none !important; }
   }
 }
 @media (prefers-reduced-motion: reduce) { .hero-brand-card { animation: none; } }
+
+/* ===== 5 départements : la dernière rangée reste centrée ===== */
+@media (min-width: 768px) {
+  .departments-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; }
+  .departments-grid > .dept-card { flex: 0 0 calc((100% - 28px) / 2); max-width: calc((100% - 28px) / 2); }
+}
+@media (min-width: 1080px) {
+  .departments-grid > .dept-card { flex: 0 0 calc((100% - 56px) / 3); max-width: calc((100% - 56px) / 3); }
+}
+@media (min-width: 1080px) { .finder-grid { grid-template-columns: repeat(6, 1fr); } }

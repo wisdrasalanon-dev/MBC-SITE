@@ -8,11 +8,6 @@
       "source": "/location-vehicules/:path*",
       "destination": "/",
       "permanent": true
-    },
-    {
-      "source": "/communication-digital/:path*",
-      "destination": "/",
-      "permanent": true
     }
   ]
 }

@@ -2,7 +2,7 @@
   "meta": {
     "lang": "fr",
     "siteName": "MBC IMMOBILIER & SERVICES SARL",
-    "tagline": "Une vision globale, quatre départements, un seul partenaire.",
+    "tagline": "Une vision globale, cinq départements, un seul partenaire.",
     "signature": "Votre partenaire de confiance !",
     "internalMotto": "Vision • Stratégie • Contrôle • Développement",
     "homeTitle": "MBC Immobilier & Services – Immobilier, construction et services au Bénin | Diaspora",
@@ -39,7 +39,7 @@
     "badge": "IMMOBILIER & SERVICES · BÉNIN",
     "titlePrefix": "Vos projets méritent un ",
     "titleHighlight": "partenaire de confiance.",
-    "subtitle": "Immobilier, construction, nettoyage et voyages : quatre départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.",
+    "subtitle": "Immobilier, construction, nettoyage, voyages et communication digitale : cinq départements d'expertise, un seul interlocuteur dédié, au Bénin et pour la diaspora.",
     "btnQuote": "Demander un devis",
     "btnWhatsapp": "Parler sur WhatsApp",
     "reassurance": {
@@ -63,7 +63,7 @@
   },
   "departmentsSection": {
     "tag": "EXPERTISE PLURIDISCIPLINAIRE",
-    "title": "Nos quatre départements d'expertise",
+    "title": "Nos cinq départements d'expertise",
     "subtitle": "Une offre globale structurée pour répondre avec rigueur à l'ensemble de vos besoins professionnels et patrimoniaux.",
     "cardLink": "Découvrir le département"
   },
@@ -118,7 +118,7 @@
     "pillars": [
       {
         "title": "Un interlocuteur unique",
-        "desc": "Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des quatre départements."
+        "desc": "Fini la multiplication des intermédiaires. Un conseiller dédié coordonne vos projets à travers l'ensemble des cinq départements."
       },
       {
         "title": "Une offre complète et intégrée",
@@ -328,7 +328,7 @@
     "about": "MBC IMMOBILIER & SERVICES SARL (Mahalakshmi Business Center) est une entreprise multiservices de référence basée à Cotonou, accompagnant particuliers, entreprises, investisseurs et membres de la diaspora.",
     "motto": "Vision • Stratégie • Contrôle • Développement",
     "quickLinks": "Navigation rapide",
-    "departments": "Nos quatre départements",
+    "departments": "Nos cinq départements",
     "contact": "Contact & Siège",
     "phone": "Téléphones",
     "email": "E-mail",

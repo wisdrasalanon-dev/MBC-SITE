@@ -15,8 +15,8 @@ const SITE_CONFIG = {
     tradeName: "MBC IMMOBILIER & SERVICES SARL — Mahalakshmi Business Center",
     signatureFR: "Votre partenaire de confiance !",
     signatureEN: "Your trusted partner!",
-    taglineFR: "Une vision globale, quatre départements, un seul partenaire.",
-    taglineEN: "A comprehensive vision, four departments, one single partner.",
+    taglineFR: "Une vision globale, cinq départements, un seul partenaire.",
+    taglineEN: "A comprehensive vision, five departments, one single partner.",
     internalMotto: "Vision • Stratégie • Contrôle • Développement",
     siteUrl: "https://mbc-immobilier-services.bj"
   },
@@ -126,6 +126,22 @@ const SITE_CONFIG = {
       signatureEN: "MBC Travel & Tourism — Your journey begins with us.",
       image: "/public/images/dept-voyages.webp",
       heroImage: "/public/images/dept-voyages.webp"
+    },
+    {
+      id: "communication",
+      number: "05",
+      code: "COM",
+      nameFR: "Communication & Digital",
+      nameEN: "Communication & Digital",
+      taglineFR: "Sites web, logos, publicité, réseaux sociaux",
+      taglineEN: "Websites, logos, advertising, social media",
+      slug: "/communication-digital",
+      accentColor: "#6B3FD4",
+      whatsappPhone: "2290197582037",
+      signatureFR: "MBC Communication & Digital — Votre image mérite le meilleur.",
+      signatureEN: "MBC Communication & Digital — Your brand deserves the best.",
+      image: "/public/images/dept-communication.webp",
+      heroImage: "/public/images/dept-communication.webp"
     }
   ]
 };

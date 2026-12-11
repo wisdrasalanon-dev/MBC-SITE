@@ -62,5 +62,21 @@
     "cardImage": "/public/images/dept-voyages.webp",
     "shortDescFR": "Réservation de billets d'avion vers toutes destinations, sélection d'hôtels, circuits touristiques au Bénin et accueil à l'aéroport de Cotonou.",
     "shortDescEN": "Airline ticketing to all worldwide destinations, curated hotel reservations, Benin discovery tours, and VIP Cotonou airport meet & greet."
+  },
+  {
+    "id": "communication",
+    "number": "05",
+    "slug": "/communication-digital",
+    "nameFR": "Communication & Digital",
+    "nameEN": "Communication & Digital",
+    "taglineFR": "Sites web, logos, publicité, réseaux sociaux",
+    "taglineEN": "Websites, logos, advertising, social media",
+    "accentColor": "#6B3FD4",
+    "accentBg": "#F5F0FF",
+    "icon": "monitor",
+    "heroImage": "/public/images/dept-communication.webp",
+    "cardImage": "/public/images/dept-communication.webp",
+    "shortDescFR": "Conception de sites web haut de gamme, logos et chartes graphiques, supports publicitaires imprimés et gestion de vos réseaux sociaux.",
+    "shortDescEN": "High-end websites, logos and brand guidelines, printed advertising materials and social media management."
   }
 ]
