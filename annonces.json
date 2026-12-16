@@ -1,0 +1,261 @@
+[
+  {
+    "id": "akpakpa-maison-01",
+    "visible": true,
+    "datePublication": "2026-12-01",
+    "transaction": "vente",
+    "type": "Maison",
+    "titre": "Maison à vendre au bord de la nouvelle corniche",
+    "localisation": "Cotonou, Akpakpa – au bord du goudron et de la nouvelle corniche, près du pont de Tokpa",
+    "ville": "Cotonou",
+    "prix": 40000000,
+    "periode": "",
+    "chambres": 2,
+    "niveau": "Garage + dépendances",
+    "usage": "Commerce, restaurant, guesthouse ou habitation",
+    "accroche": "Opportunité rare à Akpakpa : maison très bien située au bord du goudron et de la nouvelle corniche, près du pont de Tokpa. Un emplacement idéal pour un commerce, un restaurant, une guesthouse ou une simple habitation.",
+    "pointsForts": [
+      "Au bord du goudron et de la nouvelle corniche",
+      "Près du pont de Tokpa",
+      "Appartement principal : 2 chambres salon, tout carrelé",
+      "Arrière-cour",
+      "Dépendances (chambres) extérieures pour le personnel ou les visiteurs",
+      "Grand garage",
+      "Idéal commerce, restaurant, guesthouse ou habitation"
+    ],
+    "conditions": [
+      {
+        "libelle": "Prix de vente",
+        "valeur": "40 000 000 FCFA"
+      },
+      {
+        "libelle": "Permis d'habiter",
+        "valeur": "Disponible"
+      },
+      {
+        "libelle": "Convention notariée",
+        "valeur": "Disponible"
+      },
+      {
+        "libelle": "Attestation de recasement",
+        "valeur": "En cours"
+      },
+      {
+        "libelle": "Commission d'agence",
+        "valeur": "Nous consulter"
+      }
+    ],
+    "photos": [
+      {
+        "image": "/images/biens/akpakpa-maison-01/01.webp",
+        "legende": "Devant la maison : la nouvelle corniche",
+        "legendeEn": "In front of the house: the new waterfront road"
+      },
+      {
+        "image": "/images/biens/akpakpa-maison-01/02.webp",
+        "legende": "Grand salon",
+        "legendeEn": "Large living room"
+      },
+      {
+        "image": "/images/biens/akpakpa-maison-01/03.webp",
+        "legende": "Salon",
+        "legendeEn": "Living room"
+      },
+      {
+        "image": "/images/biens/akpakpa-maison-01/04.webp",
+        "legende": "Cour et dépendances",
+        "legendeEn": "Courtyard and outbuildings"
+      },
+      {
+        "image": "/images/biens/akpakpa-maison-01/05.webp",
+        "legende": "Entrée / sortie portail et garage",
+        "legendeEn": "Gate entrance and garage"
+      }
+    ],
+    "anglais": {
+      "titre": "House for sale on the new waterfront road",
+      "localisation": "Cotonou, Akpakpa – on the main road and the new waterfront, near Tokpa bridge",
+      "usage": "Retail, restaurant, guesthouse or residential",
+      "accroche": "A rare opportunity in Akpakpa: a very well-located house on the main road and the new waterfront, near Tokpa bridge. An ideal spot for a shop, a restaurant, a guesthouse or a family home.",
+      "niveau": "Garage + outbuildings",
+      "pointsForts": [
+        "On the main road and the new waterfront",
+        "Near Tokpa bridge",
+        "Main apartment: 2 bedrooms and living room, fully tiled",
+        "Backyard",
+        "Outbuildings (rooms) for staff or guests",
+        "Large garage",
+        "Ideal for retail, restaurant, guesthouse or residential use"
+      ],
+      "conditions": [
+        {
+          "libelle": "Sale price",
+          "valeur": "40,000,000 FCFA"
+        },
+        {
+          "libelle": "Occupancy permit",
+          "valeur": "Available"
+        },
+        {
+          "libelle": "Notarised agreement",
+          "valeur": "Available"
+        },
+        {
+          "libelle": "Resettlement certificate",
+          "valeur": "In progress"
+        },
+        {
+          "libelle": "Agency commission",
+          "valeur": "Please ask us"
+        }
+      ]
+    }
+  },
+  {
+    "id": "godomey-3ch-01",
+    "visible": true,
+    "datePublication": "2026-12-01",
+    "transaction": "location",
+    "type": "Appartement",
+    "titre": "Appartement chic 3 chambres salon",
+    "localisation": "Godomey – Nouveau goudron Talon, au bord de la voie",
+    "ville": "Godomey",
+    "prix": 160000,
+    "periode": "/ mois",
+    "chambres": 3,
+    "sallesDeBain": 3,
+    "niveau": "Rez-de-chaussée",
+    "usage": "Habitation ou bureau",
+    "accroche": "Immeuble nouvellement construit à deux pas du goudron, dans une zone calme et résidentielle. Appartement seul au rez-de-chaussée, maison avec portail toujours fermé.",
+    "pointsForts": [
+      "Immeuble nouvellement construit, à 2 pas du goudron",
+      "Zone calme et résidentielle",
+      "Appartement seul au rez-de-chaussée",
+      "Grand salon staffé avec 2 brasseurs",
+      "3 chambres, chacune avec sa salle de bain",
+      "Brasseur dans chaque chambre",
+      "Cuisine à part",
+      "Grande véranda",
+      "Arrière-cour",
+      "Portail toujours fermé"
+    ],
+    "conditions": [
+      {
+        "libelle": "Loyer mensuel",
+        "valeur": "160 000 FCFA"
+      },
+      {
+        "libelle": "Caution",
+        "valeur": "3 mois"
+      },
+      {
+        "libelle": "Loyer prépayé",
+        "valeur": "3 mois"
+      },
+      {
+        "libelle": "Caution eau",
+        "valeur": "50 000 FCFA"
+      },
+      {
+        "libelle": "Commission d'agence",
+        "valeur": "Nous consulter"
+      },
+      {
+        "libelle": "Frais de visite",
+        "valeur": "3 000 FCFA"
+      }
+    ],
+    "photos": [
+      {
+        "image": "/images/biens/godomey-3ch-01/01.webp",
+        "legende": "Façade de l'immeuble et portail",
+        "legendeEn": "Building facade and gate"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/02.webp",
+        "legende": "Grand salon staffé",
+        "legendeEn": "Large living room"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/03.webp",
+        "legende": "Salon et accès aux chambres",
+        "legendeEn": "Living room and access to bedrooms"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/04.webp",
+        "legende": "Entrée",
+        "legendeEn": "Entrance"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/05.webp",
+        "legende": "Grande véranda",
+        "legendeEn": "Large veranda"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/06.webp",
+        "legende": "Salle de bain",
+        "legendeEn": "Bathroom"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/07.webp",
+        "legende": "Douche",
+        "legendeEn": "Shower"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/08.webp",
+        "legende": "Couloir vers la cour",
+        "legendeEn": "Hallway to the yard"
+      },
+      {
+        "image": "/images/biens/godomey-3ch-01/09.webp",
+        "legende": "L'immeuble côté rue",
+        "legendeEn": "Building from the street"
+      }
+    ],
+    "anglais": {
+      "titre": "Stylish 3-bedroom apartment with living room",
+      "localisation": "Godomey – New Talon road, roadside",
+      "usage": "Residential or office use",
+      "accroche": "Newly built building a short walk from the main road, in a quiet residential area. The only apartment on the ground floor, in a compound with a gate that is always closed.",
+      "niveau": "Ground floor",
+      "pointsForts": [
+        "Newly built, a short walk from the main road",
+        "Quiet residential area",
+        "Only apartment on the ground floor",
+        "Large living room with decorative ceiling and 2 ceiling fans",
+        "3 bedrooms, each with its own bathroom",
+        "Ceiling fan in every bedroom",
+        "Separate kitchen",
+        "Large veranda",
+        "Backyard",
+        "Gate always closed"
+      ],
+      "conditions": [
+        {
+          "libelle": "Monthly rent",
+          "valeur": "160,000 FCFA"
+        },
+        {
+          "libelle": "Security deposit",
+          "valeur": "3 months"
+        },
+        {
+          "libelle": "Prepaid rent",
+          "valeur": "3 months"
+        },
+        {
+          "libelle": "Water deposit",
+          "valeur": "50,000 FCFA"
+        },
+        {
+          "libelle": "Agency commission",
+          "valeur": "Please ask us"
+        },
+        {
+          "libelle": "Viewing fee",
+          "valeur": "3,000 FCFA"
+        }
+      ]
+    }
+  }
+]

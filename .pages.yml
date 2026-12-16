@@ -1,0 +1,169 @@
+# Configuration de l'éditeur Pages CMS (pagescms.org) — MBC Immobilier & Services
+# Permet au client d'ajouter, modifier ou retirer ses biens par formulaire,
+# sans toucher au code. Les photos sont enregistrées dans images/biens/.
+
+media:
+  input: images/biens
+  output: /images/biens
+  rename: safe
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: annonces
+    label: Biens disponibles
+    type: file
+    path: annonces.json
+    format: json
+    list: true
+    fields:
+      - name: visible
+        label: Afficher ce bien sur le site
+        description: Décochez pour masquer le bien (loué, vendu) sans le supprimer.
+        type: boolean
+        default: true
+      - name: datePublication
+        label: Date de publication
+        type: date
+        required: true
+      - name: transaction
+        label: Location ou vente
+        type: select
+        required: true
+        options:
+          values:
+            - { value: location, label: "À louer" }
+            - { value: vente, label: "À vendre" }
+      - name: type
+        label: Type de bien
+        type: select
+        required: true
+        options:
+          values:
+            - Maison
+            - Appartement
+            - Villa
+            - Studio
+            - Terrain
+            - Bureau
+            - Boutique / local commercial
+            - Entrepôt
+            - Autre
+      - name: titre
+        label: Titre de l'annonce
+        description: "Exemple : Appartement chic 3 chambres salon. Ne le modifiez plus après publication si le lien du bien a déjà été partagé."
+        type: string
+        required: true
+      - name: localisation
+        label: Localisation
+        description: "Exemple : Godomey – Nouveau goudron Talon, au bord de la voie"
+        type: string
+        required: true
+      - name: ville
+        label: Ville
+        type: string
+      - name: prix
+        label: Prix en FCFA (chiffres seulement)
+        description: "Exemple : 160000. Pour une location, c'est le prix par mois ou par an."
+        type: number
+        required: true
+      - name: periode
+        label: Période du loyer
+        description: Pour une location uniquement. Laissez vide pour une vente.
+        type: select
+        options:
+          values: ["/ mois", "/ an"]
+      - name: chambres
+        label: Nombre de chambres
+        type: number
+      - name: sallesDeBain
+        label: Nombre de salles de bain
+        type: number
+      - name: niveau
+        label: Niveau ou précision
+        description: "Exemple : Rez-de-chaussée, ou Garage + dépendances"
+        type: string
+      - name: usage
+        label: Usage possible
+        description: "Exemple : Habitation ou bureau"
+        type: string
+      - name: accroche
+        label: Description
+        description: Quelques phrases qui présentent le bien.
+        type: text
+        required: true
+      - name: pointsForts
+        label: Points forts
+        description: Un point par ligne (ajoutez-en avec le bouton +).
+        type: string
+        list: true
+      - name: conditions
+        label: Conditions
+        description: "Exemple : libellé « Caution », valeur « 3 mois »."
+        type: object
+        list: true
+        fields:
+          - name: libelle
+            label: Libellé
+            type: string
+          - name: valeur
+            label: Valeur
+            type: string
+      - name: photos
+        label: Photos
+        description: "La première photo sert d'image principale. Réduisez les photos avant de les envoyer (idéalement moins de 400 Ko chacune)."
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+            required: true
+          - name: legende
+            label: Légende
+            type: string
+          - name: legendeEn
+            label: Légende en anglais (facultatif)
+            type: string
+      - name: anglais
+        label: Traduction en anglais (facultatif)
+        description: Si vous laissez vide, la version anglaise du site affichera le texte en français.
+        type: object
+        fields:
+          - name: titre
+            label: Titre
+            type: string
+          - name: localisation
+            label: Localisation
+            type: string
+          - name: usage
+            label: Usage possible
+            type: string
+          - name: niveau
+            label: Niveau ou précision
+            type: string
+          - name: accroche
+            label: Description
+            type: text
+          - name: pointsForts
+            label: Points forts
+            type: string
+            list: true
+          - name: conditions
+            label: Conditions
+            type: object
+            list: true
+            fields:
+              - name: libelle
+                label: Libellé
+                type: string
+              - name: valeur
+                label: Valeur
+                type: string
+      - name: id
+        label: Identifiant technique
+        description: "Laissez vide pour un nouveau bien (créé automatiquement). Ne le modifiez jamais."
+        type: string
+
+settings:
+  content:
+    merge: true
