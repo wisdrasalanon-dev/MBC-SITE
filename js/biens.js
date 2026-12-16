@@ -9,6 +9,49 @@
   function t(o) { if (o == null) return ''; if (typeof o === 'string') return o; return o[lang()] || o.fr || ''; }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function price(n) { return lang() === 'en' ? n.toLocaleString('en-US') : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
+
+  /* ---------- Données : annonces.json (modifiable par formulaire via le CMS) ---------- */
+  var TYPE_EN = { 'Maison': 'House', 'Appartement': 'Apartment', 'Villa': 'Villa', 'Studio': 'Studio', 'Terrain': 'Land',
+    'Bureau': 'Office', 'Boutique / local commercial': 'Shop / commercial space', 'Entrepôt': 'Warehouse', 'Autre': 'Other' };
+  var PER_EN = { '/ mois': '/ month', '/ an': '/ year' };
+  function slug(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
+  function has(v) { return v != null && String(v).trim() !== ''; }
+  function pair(fr, en) { fr = has(fr) ? String(fr) : ''; return { fr: fr, en: has(en) ? String(en) : fr }; }
+  function strip(p) { return String(p || '').replace(/^\/+/, ''); }
+  function normalize(r, idx) {
+    if (!r || !has(r.titre)) return null;
+    var an = r.anglais || {};
+    var photos = (r.photos || []).filter(function (p) { return p && has(p.image); }).map(function (p) {
+      return { src: strip(p.image), fr: p.legende || '', en: has(p.legendeEn) ? p.legendeEn : (p.legende || '') };
+    });
+    if (!photos.length) return null;
+    var pts = Array.isArray(r.pointsForts) ? r.pointsForts.filter(has) : [];
+    var ptsEn = Array.isArray(an.pointsForts) ? an.pointsForts.filter(has) : [];
+    var cond = (r.conditions || []).filter(function (c) { return c && has(c.libelle); });
+    var condEn = an.conditions || [];
+    return {
+      id: has(r.id) ? String(r.id) : (slug(r.titre) + (r.datePublication ? '-' + r.datePublication : '-' + idx)),
+      visible: r.visible !== false,
+      datePublication: r.datePublication ? String(r.datePublication).slice(0, 10) : '',
+      transaction: r.transaction === 'vente' ? 'vente' : 'location',
+      type: { fr: r.type || '', en: TYPE_EN[r.type] || r.type || '' },
+      titre: pair(r.titre, an.titre),
+      usage: has(r.usage) ? pair(r.usage, an.usage) : null,
+      localisation: pair(r.localisation, an.localisation),
+      ville: r.ville || '',
+      prix: Number(r.prix) || 0,
+      periode: { fr: r.periode || '', en: PER_EN[r.periode] || r.periode || '' },
+      chiffres: { chambres: Number(r.chambres) || 0, sallesDeBain: Number(r.sallesDeBain) || 0, niveau: has(r.niveau) ? pair(r.niveau, an.niveau) : null },
+      accroche: pair(r.accroche, an.accroche),
+      pointsForts: { fr: pts, en: ptsEn.length ? ptsEn : pts },
+      conditions: cond.map(function (c, i) {
+        var e = condEn[i] || {};
+        return { fr: [c.libelle, c.valeur || ''], en: [has(e.libelle) ? e.libelle : c.libelle, has(e.valeur) ? e.valeur : (c.valeur || '')] };
+      }),
+      photos: photos
+    };
+  }
+
   function list() {
     return (window.MBC_ANNONCES || []).filter(function (a) { return a.visible !== false; })
       .sort(function (a, b) { return (b.datePublication || '').localeCompare(a.datePublication || ''); });
@@ -167,7 +210,12 @@
     });
   }
 
-  function renderAll() { renderList(); renderFiche(); }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderAll); else renderAll();
+  var loaded = false;
+  function renderAll() { if (loaded) { renderList(); renderFiche(); } }
+  function ready() { loaded = true; if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderAll); else renderAll(); }
+  fetch(BASE + 'annonces.json', { cache: 'no-cache' })
+    .then(function (r) { return r.json(); })
+    .then(function (rows) { window.MBC_ANNONCES = rows.map(normalize).filter(Boolean); ready(); })
+    .catch(function () { window.MBC_ANNONCES = []; ready(); });
   new MutationObserver(renderAll).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();

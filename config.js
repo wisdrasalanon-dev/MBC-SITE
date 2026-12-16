@@ -18,7 +18,7 @@ const SITE_CONFIG = {
     taglineFR: "Une vision globale, cinq départements, un seul partenaire.",
     taglineEN: "A comprehensive vision, five departments, one single partner.",
     internalMotto: "Vision • Stratégie • Contrôle • Développement",
-    siteUrl: "https://mbc-immobilier-services.bj"
+    siteUrl: "https://mbcbenin.com"
   },
   contacts: {
     primaryPhone: {
