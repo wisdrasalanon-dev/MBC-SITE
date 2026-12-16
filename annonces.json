@@ -1,6 +1,5 @@
 [
   {
-    "id": "akpakpa-maison-01",
     "visible": true,
     "datePublication": "2026-12-01",
     "transaction": "vente",
@@ -9,7 +8,6 @@
     "localisation": "Cotonou, Akpakpa – au bord du goudron et de la nouvelle corniche, près du pont de Tokpa",
     "ville": "Cotonou",
     "prix": 40000000,
-    "periode": "",
     "chambres": 2,
     "niveau": "Garage + dépendances",
     "usage": "Commerce, restaurant, guesthouse ou habitation",
@@ -76,8 +74,8 @@
       "titre": "House for sale on the new waterfront road",
       "localisation": "Cotonou, Akpakpa – on the main road and the new waterfront, near Tokpa bridge",
       "usage": "Retail, restaurant, guesthouse or residential",
-      "accroche": "A rare opportunity in Akpakpa: a very well-located house on the main road and the new waterfront, near Tokpa bridge. An ideal spot for a shop, a restaurant, a guesthouse or a family home.",
       "niveau": "Garage + outbuildings",
+      "accroche": "A rare opportunity in Akpakpa: a very well-located house on the main road and the new waterfront, near Tokpa bridge. An ideal spot for a shop, a restaurant, a guesthouse or a family home.",
       "pointsForts": [
         "On the main road and the new waterfront",
         "Near Tokpa bridge",
@@ -109,10 +107,10 @@
           "valeur": "Please ask us"
         }
       ]
-    }
+    },
+    "id": "akpakpa-maison-01"
   },
   {
-    "id": "godomey-3ch-01",
     "visible": true,
     "datePublication": "2026-12-01",
     "transaction": "location",
@@ -216,8 +214,8 @@
       "titre": "Stylish 3-bedroom apartment with living room",
       "localisation": "Godomey – New Talon road, roadside",
       "usage": "Residential or office use",
-      "accroche": "Newly built building a short walk from the main road, in a quiet residential area. The only apartment on the ground floor, in a compound with a gate that is always closed.",
       "niveau": "Ground floor",
+      "accroche": "Newly built building a short walk from the main road, in a quiet residential area. The only apartment on the ground floor, in a compound with a gate that is always closed.",
       "pointsForts": [
         "Newly built, a short walk from the main road",
         "Quiet residential area",
@@ -256,6 +254,47 @@
           "valeur": "3,000 FCFA"
         }
       ]
-    }
+    },
+    "id": "godomey-3ch-01"
+  },
+  {
+    "visible": true,
+    "datePublication": "2026-12-16",
+    "transaction": "location",
+    "type": "Maison",
+    "titre": "ZZEEGGG",
+    "localisation": "COTONOU ",
+    "ville": "COTONOU ",
+    "prix": 149998,
+    "periode": "/ mois",
+    "chambres": 2,
+    "sallesDeBain": 1,
+    "accroche": "TTTTTTTT",
+    "photos": [
+      {
+        "image": "/images/biens/pere-noel-africain-dans-un-salon-chaleureux.png"
+      }
+    ]
+  },
+  {
+    "visible": true,
+    "datePublication": "2026-12-16",
+    "transaction": "location",
+    "type": "Maison",
+    "titre": "x nc n sns ns snd nd",
+    "localisation": "cotonou",
+    "ville": "cotonou",
+    "prix": 150,
+    "periode": "/ mois",
+    "chambres": 2,
+    "sallesDeBain": 1,
+    "niveau": " Rez-de-chaussée",
+    "usage": " Habitation ",
+    "accroche": "RETYUIOGHB",
+    "photos": [
+      {
+        "image": "/images/biens/pere-noel-africain-dans-un-salon-chaleureux.png"
+      }
+    ]
   }
 ]
