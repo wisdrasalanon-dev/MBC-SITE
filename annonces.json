@@ -256,45 +256,5 @@
       ]
     },
     "id": "godomey-3ch-01"
-  },
-  {
-    "visible": true,
-    "datePublication": "2026-12-16",
-    "transaction": "location",
-    "type": "Maison",
-    "titre": "ZZEEGGG",
-    "localisation": "COTONOU ",
-    "ville": "COTONOU ",
-    "prix": 149998,
-    "periode": "/ mois",
-    "chambres": 2,
-    "sallesDeBain": 1,
-    "accroche": "TTTTTTTT",
-    "photos": [
-      {
-        "image": "/images/biens/pere-noel-africain-dans-un-salon-chaleureux.png"
-      }
-    ]
-  },
-  {
-    "visible": true,
-    "datePublication": "2026-12-16",
-    "transaction": "location",
-    "type": "Maison",
-    "titre": "x nc n sns ns snd nd",
-    "localisation": "cotonou",
-    "ville": "cotonou",
-    "prix": 150,
-    "periode": "/ mois",
-    "chambres": 2,
-    "sallesDeBain": 1,
-    "niveau": " Rez-de-chaussée",
-    "usage": " Habitation ",
-    "accroche": "RETYUIOGHB",
-    "photos": [
-      {
-        "image": "/images/biens/pere-noel-africain-dans-un-salon-chaleureux.png"
-      }
-    ]
   }
 ]
