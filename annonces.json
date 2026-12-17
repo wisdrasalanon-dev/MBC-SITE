@@ -256,5 +256,28 @@
       ]
     },
     "id": "godomey-3ch-01"
+  },
+  {
+    "visible": true,
+    "datePublication": "2026-12-16",
+    "transaction": "location",
+    "type": "Appartement",
+    "titre": "Appartement chic 3 chambres salon au 1er étage et unique a ce niveau. Chaque chambre avec une douche",
+    "localisation": "Godomey voie Talon",
+    "prix": 155,
+    "periode": "/ mois",
+    "chambres": 3,
+    "sallesDeBain": 3,
+    "niveau": "01",
+    "usage": "Bureaux, habitation ou résidence meublée ",
+    "accroche": "Appartement bien aéré situé dans un immeuble proche du goudron. Bâtiment moderne et neuf , 4 ménages dont un ménage par niveau du Rez de Chaussée au 3e étage ",
+    "photos": [
+      {
+        "image": "/images/biens/508.jpg"
+      },
+      {
+        "image": "/images/biens/506.jpg"
+      }
+    ]
   }
 ]
